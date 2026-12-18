@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조직심리학 기말 공부판</title>
+<style>
+:root{color-scheme:light;--paper:#f7f8f4;--white:#fff;--ink:#172623;--muted:#4d5d57;--rule:#d8e0d8;--accent:#18604d;--accent-dark:#104739;--cue:#edf5ef;--scope:#f7edd6;--scope-edge:#8b6426}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--accent-dark);text-underline-offset:3px}a:hover{color:#0b382b}a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #2a806a;outline-offset:3px}
+a,button{-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.3;letter-spacing:-.028em}
+header.hero{max-width:1200px;margin:auto;padding:54px 36px 28px}
+.eyebrow{color:var(--accent);font-size:.88rem;font-weight:740;letter-spacing:.02em}
+.hero h1{font-size:clamp(2.15rem,5vw,3.5rem);font-weight:790;margin:6px 0 9px}
+.subtitle{color:var(--muted);font-size:1.05rem}
+.scope{max-width:1200px;margin:0 auto;padding:0 36px 22px}
+.scope p{background:var(--scope);border-left:3px solid var(--scope-edge);padding:10px 16px;border-radius:0 8px 8px 0;color:#493715}
+.shell{max-width:1200px;margin:auto;display:grid;grid-template-columns:225px minmax(0,1fr);gap:35px;padding:8px 36px 96px}
+nav{align-self:start;position:sticky;top:20px;padding:20px 0 0}
+nav h2{font-size:.94rem;margin:0 0 8px;color:var(--muted)}
+nav ol{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+nav a{display:flex;gap:.65rem;padding:8px 5px;border-bottom:1px solid var(--rule);text-decoration:none;font-size:.91rem;line-height:1.45}
+nav a span{font-feature-settings:"tnum";color:var(--accent);font-weight:740;min-width:1.55rem}
+nav a:hover{background:var(--cue)}
+main{min-width:0}
+article{padding:27px 0 30px;border-top:1px solid var(--rule);scroll-margin-top:13px}
+article:first-child{border-top:0;padding-top:14px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:13px}
+.page{color:var(--accent);font-size:.91rem;font-weight:750;white-space:nowrap}
+article h2,.closing h2{font-size:clamp(1.37rem,3.3vw,1.93rem);font-weight:760}
+.slide{margin:0 0 19px;background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:1800/1013;object-fit:contain}
+.notes > h3,.lecture > h3{font-size:1rem;font-weight:745;margin:0 0 8px}
+.notes p{margin:0 0 10px}
+.notes ul,.notes ol{padding-left:1.55em;margin:7px 0 12px}
+.notes li+li{margin-top:5px}
+.terms{display:grid;grid-template-columns:max-content 1fr;border-block:1px solid var(--rule);margin:9px 0 12px}
+.terms dt,.terms dd{margin:0;padding:7px 11px;border-bottom:1px solid var(--rule)}
+.terms dt{font-weight:700}
+.terms dt span{display:block;font-size:.83rem;color:var(--muted);font-weight:500}
+.terms :nth-last-child(-n+2){border:0}
+table{border-collapse:collapse;width:100%;margin:9px 0 12px;text-align:left;background:#fff}
+th,td{border:1px solid var(--rule);padding:8px 11px;vertical-align:top}
+th{background:var(--cue)}
+.lecture{background:var(--cue);border-left:3px solid #49876e;border-radius:0 8px 8px 0;padding:12px 16px;margin:16px 0 12px}
+.lecture ul{padding:0;list-style:none;margin:0}
+.lecture li+li{margin-top:10px;border-top:1px solid #ceded3;padding-top:8px}
+.lecture p{margin-top:1px}
+.clip{font-size:.86rem;font-weight:720;color:var(--accent-dark)}
+.review{border-top:1px solid var(--rule);padding-top:9px;margin-top:12px}
+.review strong{margin-right:7px}
+.sources{font-size:.89rem;color:var(--muted)}
+.closing{border-top:1px solid var(--rule);padding-top:22px;scroll-margin-top:13px}
+.closing p{margin:9px 0}
+.closing ul{margin:7px 0 16px;padding-left:1.4em}
+.playback[hidden]{display:none}
+.playback{background:#fff;border-top:1px solid var(--rule);box-shadow:0 -8px 24px #1733251a;position:fixed;z-index:3;bottom:0;left:0;right:0;padding:9px 18px}
+.playback-inner{max-width:1130px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.playback strong{flex:1;font-size:.9rem;min-width:150px}
+.playback audio{height:38px;width:min(390px,100%);flex:2}
+button{border:1px solid var(--rule);border-radius:6px;padding:5px 10px;background:#fff;color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer}
+.playback-status{font-size:.85rem;color:var(--muted);flex-basis:100%}
+.playback-status:empty{display:none}
+@media(max-width:800px){.shell{grid-template-columns:minmax(0,1fr);gap:12px;padding-inline:20px}nav{position:static;padding-top:2px}nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}header.hero{padding:36px 20px 17px}.scope{padding:0 20px 13px}}
+@media(max-width:440px){body{font-size:15px}.shell{padding-inline:14px}header.hero,.scope{padding-inline:14px}.section-head{gap:8px}nav ol{grid-template-columns:1fr}.terms{grid-template-columns:1fr}.terms dt{border-bottom:0;padding-bottom:0}.terms dd{padding-top:1px}.terms :nth-last-child(2){border:0}.lecture{padding:10px 12px}.playback audio{flex:1 1 100%;order:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:#fff;font-size:11pt}.shell{display:block;padding:0}.hero,.scope{padding:0 0 14px!important}nav,.playback{display:none!important}article{break-before:page}.slide{max-width:170mm;break-inside:avoid}.lecture,table,dl{break-inside:avoid}}
+
+.chapter-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:.91rem;margin:0 0 12px}
+.chapter-nav a{padding:2px 0}
+nav{max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.gap{font-size:.88rem;color:var(--muted);border-left:2px solid var(--rule);padding:3px 0 3px 11px;margin:10px 0 0}
+.source-row{padding-left:0;list-style:none;margin-top:14px}
+.source-row li{margin:4px 0}
+.index-main{max-width:1200px;margin:auto;padding:8px 36px 70px}
+.index-main h2{font-size:1.25rem;margin:13px 0}
+.index-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.index-list li{border-bottom:1px solid var(--rule)}
+.index-list a{display:grid;grid-template-columns:60px 1fr auto;align-items:center;gap:5px 16px;padding:12px 7px;text-decoration:none}
+.index-list a:hover{background:var(--cue)}
+.index-list .chapter-number{font-weight:750;color:var(--accent)}
+.index-list .chapter-summary{display:block;color:var(--muted);font-size:.92rem}
+.index-list .chapter-size{color:var(--muted);font-size:.87rem;white-space:nowrap}
+@media(max-width:800px){nav{max-height:280px}.index-main{padding-inline:20px}.index-list a{grid-template-columns:44px 1fr}.index-list .chapter-size{grid-column:2}}
+
+.practice,.exam-index{border-top:1px solid var(--rule);padding-top:24px;margin-top:24px;scroll-margin-top:12px}
+.practice h2,.exam-index h2{font-size:clamp(1.38rem,3vw,1.85rem);margin:0 0 10px}
+.practice-intro,.question-no,.quiz-sources,.write-answer{font-size:.9rem;color:var(--muted)}
+.question{padding:21px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.question-no{font-weight:720;color:var(--accent);margin-bottom:5px}
+.question h3{font-size:1.1rem;line-height:1.55;margin-bottom:10px}
+.options{display:grid;gap:5px}
+.options label{display:flex;gap:10px;align-items:baseline;padding:7px 12px;line-height:1.6;border-radius:6px;background:var(--white);border:1px solid var(--rule);cursor:pointer}
+.options label:has(:checked){background:var(--cue);border-color:var(--accent)}
+.options input{accent-color:var(--accent);flex:none;margin:0}
+.write-answer{display:block}
+.write-answer textarea{display:block;width:100%;font:inherit;font-size:1rem;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;color:var(--ink);background:#fff;resize:vertical}
+.solution{margin-top:12px}
+.solution summary{display:list-item;width:fit-content;color:var(--accent-dark);cursor:pointer;font-weight:650;padding:4px 0}
+.solution summary:focus-visible,.write-answer textarea:focus-visible,.options input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.solution-body{background:var(--cue);padding:12px 16px;margin-top:5px;border-radius:7px}
+.solution-body p+p{margin-top:5px}
+.verdict{font-weight:700}.verdict:empty{display:none}
+.quiz-sources a{display:inline-block;padding:2px 0}
+.slide-clue{padding:10px 14px;border-inline-start:3px solid var(--scope-edge);margin-top:12px;background:#fcf6e9}
+.slide-clue h3{font-size:1rem}.slide-clue a{display:inline-block;margin-top:4px}
+.analogy{border-top:1px solid var(--rule);padding-top:8px;font-size:.93rem}
+.expected-index{margin:25px 0}.expected-index h2{margin-bottom:6px}
+.expected-index ul{padding-left:0;list-style:none;margin-top:12px}
+.expected-index li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;border-top:1px solid var(--rule);padding:9px 0}
+.expected-index li strong{min-width:3em}.expected-index a{font-size:.94rem}
+.exam-index p{max-width:85ch}
+.exam-index .exam-stat{color:var(--accent-dark);margin-bottom:8px}
+.exam-patterns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px;margin:22px 0 12px}
+.exam-patterns h3,.practice-index-title{font-size:1.04rem;margin-bottom:6px}
+.practice-index-title{margin-top:22px}
+.quiz-links{display:flex;flex-wrap:wrap;gap:6px 10px;margin:10px 0 18px}
+.quiz-links a{display:inline-block;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:5px 13px}
+@media(max-width:750px){.exam-patterns{grid-template-columns:1fr;gap:12px}}
+@media print{.question{break-inside:avoid}.practice{break-before:page}}
+</style>
+</head>
+<body>
+<header class="hero"><p class="eyebrow">조직심리학</p><h1>기말 공부판</h1>
+<p class="subtitle">전 슬라이드 심화 해설·발표자 노트·시험 포인트와 타임스탬프 수업 녹음</p>
+<p class="sources"><a href="#expected-index">PPT 예상문제 21개</a> · <a href="#final-notice">기말 출제 공지 &amp; 가상 기업 사례 연습</a> · <a href="#exam">중간고사 출제 분석</a> · <a href="#practice-list">장별 문제 96개</a></p></header>
+<section class="scope" aria-label="학습 범위"><p>학습 범위는 <strong>6장 후반(15~21쪽)과 7~11장, 13장</strong>이다(총 142쪽). 모든 슬라이드에 PPT 본문·발표자 노트·핵심 연구 수치·시험 주의 포인트를 총합 정리했고, 12/18 추가된 <strong>13장 녹음 2개(전·후반)를 4-GPU 서버 Whisper large-v3로 전사해 13장 24쪽에 타임스탬프 오디오를 연결</strong>했다.</p></section>
+<main class="index-main"><h2>단원별 공부판</h2><ol class="index-list">
+<li><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html">
+  <span class="chapter-number">6장</span><span><strong>작업 동기 I · 후반</strong><span class="chapter-summary">일의 의미 · 임파워먼트 · 몰입 · 열정 착취와 전염</span></span><span class="chapter-size">7쪽 · 녹취 7쪽 · 문제 9개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html">
+  <span class="chapter-number">7장</span><span><strong>작업 동기 II</strong><span class="chapter-summary">기대이론 · 형평/조직공정성 · 강화 · 목표설정 · 성장 마인드셋</span></span><span class="chapter-size">23쪽 · 녹취 23쪽 · 문제 18개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html">
+  <span class="chapter-number">8장</span><span><strong>작업 동기 III</strong><span class="chapter-summary">직무설계 · JCM · WDQ 영문척도 · 직무가공 · AI 직무설계</span></span><span class="chapter-size">19쪽 · 녹취 17쪽 · 문제 18개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html">
+  <span class="chapter-number">9장</span><span><strong>리더십 I</strong><span class="chapter-summary">특성·행동 · 대체물 · 상황 접근 · 권력·영향력 · LMX</span></span><span class="chapter-size">26쪽 · 녹취 14쪽 · 문제 18개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html">
+  <span class="chapter-number">10장</span><span><strong>리더십 II</strong><span class="chapter-summary">변혁적·카리스마·진정성·서번트·윤리 · 인과 착각 · ILT · 팔로워십</span></span><span class="chapter-size">23쪽 · 녹취 23쪽 · 문제 18개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html">
+  <span class="chapter-number">11장</span><span><strong>리더십 III</strong><span class="chapter-summary">Dark Triad · 학대적 감독 · 독성 삼각형 · GLOBE · 성차 · 대나무 천장</span></span><span class="chapter-size">17쪽 · 녹취 8쪽 · 문제 18개</span>
+</a></li>
+<li><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html">
+  <span class="chapter-number">13장</span><span><strong>조직문화와 조직분위기</strong><span class="chapter-summary">조직사회화 · 정보추구 · Schein 3층 · ASA · CVM · 문화와 분위기</span></span><span class="chapter-size">27쪽 · 녹취 24쪽 · 문제 18개</span>
+</a></li></ol>
+<p class="sources" style="margin-top:16px"><a href="%EB%85%B9%EC%B7%A8/%EB%AA%A9%EB%A1%9D.md">전체 녹취 목록 (13장 전사 포함)</a> · <a href="../%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/Work%20Design%20Questionnaire.docx">WDQ 영문 척도 원본 (DOCX)</a></p>
+
+<section class="exam-index" id="final-notice" aria-labelledby="final-notice-head">
+<h2 id="final-notice-head">2026 기말고사 출제 공지 &amp; 가상 기업 상황 신유형 대비</h2>
+<p class="exam-stat"><strong>40~50문항</strong>　사지선다형 · 단답형 · O/X (중간고사와 동일 유형 + <strong>가상의 기업 상황 제시형 대폭 증가</strong>)</p>
+<p>기말고사도 중간고사와 동일하게 사지선다·단답·O/X가 혼합 출제되지만, <strong>가상의 기업·팀 상황을 짧게 제시하고 해당 이론·하위요인·오류를 판별하게 하는 문항</strong>이 사지선다(및 일부 O/X·단답형)에서 크게 늘어난다.</p>
+<div class="slide-clue">
+<h3>교수님 공지 예시 문항 분석</h3>
+<p><em>“한 팀장은 프로젝트의 목표와 마감일을 알려 주고, 구체적인 작업 순서와 방법은 담당 직원이 정하도록 했다. 직원은 자신의 판단에 따라 일을 진행하고 있다고 느꼈다. 자기결정성 이론에서 이 사례와 가장 직접적으로 관련된 기본 심리적 욕구는? ① 관계성 ② 유능성 ③ 자율성 ④ 영향력”</em> → 정답 <strong>③ 자율성</strong></p>
+<p><strong>풀이 핵심</strong>: 지문의 행동 단서(“작업 순서·방법을 스스로 결정, 자신의 판단”)와 <strong>보기 속 타 이론 함정</strong>(④ 영향력은 SDT가 아니라 6장 심리적 임파워먼트 차원!)을 동시에 가려내는 연습이 중요하다. 중간고사 기출의 “틀린 것 고르기 · 영문 척도 문항 판별 · 영어 용어 단답 · 연구 결과 방향” 패턴과 결합해 대비한다.</p>
+</div>
+<h3 class="practice-index-title">단원별 가상 기업 상황 집중 연습 (36문항)</h3>
+<div class="quiz-links"><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#scenario-practice">6장 사례 (6)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#scenario-practice">7장 사례 (5)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#scenario-practice">8장 사례·WDQ (5)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#scenario-practice">9장 사례 (5)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#scenario-practice">10장 사례 (5)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#scenario-practice">11장 사례 (5)</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html#scenario-practice">13장 사례 (5)</a></div>
+</section>
+
+<section class="expected-index" id="expected-index" aria-labelledby="expected-index-head">
+<h2 id="expected-index-head">PPT에서 출제될 만한 21곳</h2>
+<p>중간 39번의 지문은 5주 PPT 8쪽에서 ‘간접 전이’ 아래에 실린 첫 번째 배우자 사례와 거의 같다. 27번은 4주 PPT 23쪽의 회복 기제 네 개 중 뒤의 두 개를 가렸다. 26번은 4주 PPT 28쪽 하단의 리뷰 결과에서 용어 하나를 비웠다. 기말 PPT에서도 같은 방식으로 옮길 수 있는 사례, 목록 안의 묶음, 연구의 구체적 결과를 6~13장마다 세 곳씩 골랐다.</p>
+<p class="sources">중간 자료　<a href="../../%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC/5%EC%A3%BC%EC%B0%A8%20%EC%9E%90%EB%A3%8C/5%EC%A3%BC.pptx">5주 PPT (8쪽)</a> · <a href="../../%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC/4%EC%A3%BC%EC%B0%A8%20%EC%9E%90%EB%A3%8C/4%EC%A3%BC.pptx">4주 PPT (23·28쪽)</a> · <a href="../../%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC/2026_2%ED%95%99%EA%B8%B0%20%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC.hwp">시험지 (26·27·39번)</a></p>
+<ul><li><strong>6장</strong><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#expected-16">16쪽 · 심리적 임파워먼트 4차원 사례 판별</a><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#expected-20">20쪽 · 열정 착취 정당화 2기제와 공정 세상 신념</a><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#expected-21">21쪽 · 열정 전염의 이점과 비용</a></li><li><strong>7장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#expected-10">10쪽 · 절차공정성의 여섯 원칙</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#expected-14">14쪽 · 부적 강화와 처벌을 가르는 단서</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#expected-22">22쪽 · 성장 마인드셋과 수행 지표의 비교</a></li><li><strong>8장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#expected-12">12쪽 · 디즈니 직원 한 명의 세 가지 직무가공</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#expected-15">15쪽 · 척도를 검증하면서 둘로 나뉜 요인</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#expected-16">16쪽 · 직무가공 메타분석의 예상 밖 결과</a></li><li><strong>9장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#expected-9">9쪽 · 오하이오 연구의 두 행동과 두 결과</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#expected-21">21쪽 · LMX 영문 척도에서 하위요인 읽기</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#expected-26">26쪽 · LMX 일치도 .35에서 비교한 두 평정</a></li><li><strong>10장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#expected-4">4쪽 · 네 가지 I 중 카리스마로 묶은 두 요소</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#expected-13">13쪽 · 성과와 윤리를 따로 평가할 때의 영어 용어</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#expected-14">14쪽 · 같은 행동을 보여 준 리더십 평정 실험</a></li><li><strong>11장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#expected-4">4쪽 · 학대적 감독을 누구에게 어떻게 묻는가</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#expected-7">7쪽 · GLOBE의 두 집단주의 척도</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#expected-17">17쪽 · 토론 훈련 실험에서 매개와 결과 구별하기</a></li><li><strong>13장</strong><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html#expected-7">7쪽 · 정보추구 책략 표의 ‘주말’ 사례</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html#expected-12">12쪽 · 경쟁 가치 모형의 사분면을 나누는 두 축</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html#expected-16">16쪽 · 강한 문화와 재무성과를 잇는 조건</a></li></ul></section><section class="exam-index" id="exam" aria-labelledby="exam-head">
+<h2 id="exam-head">중간고사 출제 분석과 기말 연습문제</h2>
+<p class="exam-stat"><strong>중간 40분 · 40문항</strong>　4지선다 29개 · 단답·빈칸·사례 작성 10개 · O/X 1개</p>
+<p>2026년 2학기 중간고사에서 가장 많았던 주문은 <strong>‘틀린 것 또는 성질이 다른 하나’를 고르는 것</strong>이었다. 4지선다 29개 중 22개가 여기에 해당한다. 지문에서 개념을 알아본 뒤에도, 보기의 어느 단어가 설명을 틀리게 만드는지 판별해야 했다.</p>
+<div class="exam-patterns">
+<section><h3>한 단어가 바뀌는 보기</h3><p>중간 10번은 같은 직원을 여러 날 조사하는 사례에 피험자간 설계라는 말을 붙였다. 3주 PPT 6쪽에서는 개인 내 변화와 개인 간 차이를 구분한다. 22번도 탈진 개념이 확장되면서 바뀐 용어의 방향을 거꾸로 제시했다.</p><p class="sources"><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#q-7-1">7장 1번 풀기</a></p></section>
+<section><h3>척도와 직장 사례에서 개념 찾기</h3><p>5번은 영문 조직몰입 문항을 읽고 하위요인을, 12번은 직장인의 행동에서 OCB 유형을 골랐다. 39번은 자원 증가가 배우자에게 제공하는 지지를 거쳐 전달되는 경로를 물었다(5주 PPT 8쪽). 기말에서는 이 유형이 가상 기업 상황으로 크게 확대된다.</p><p class="sources"><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#sc-8-1">8장 WDQ 영문척도 풀기</a> · <a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#q-9-6">9장 6번 풀기</a></p></section>
+<section><h3>연구에서 무엇을 발견했는지</h3><p>7번은 Lesener 등의 메타분석에서 조직 수준 요인의 예 하나를 요구했다(2주 PPT 12쪽). 31번은 대면·재택 선호 이유로 공통 보고된 항목 하나를 쓰게 했다(5주 PPT 19쪽). 연구명, 비교 대상, 결과의 방향을 함께 기억해야 풀 수 있는 방식이다.</p><p class="sources"><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#q-11-10">11장 10번 풀기</a></p></section>
+<section><h3>단답이 요구하는 답의 범위</h3><p>13번은 시민행동 압력을 느끼는 상황을 직접 만들게 했고, 16번은 설명에 해당하는 용어를 영어로 쓰게 했다(3주 PPT 13·21쪽). 27번은 회복 기제 두 가지를 요구했다. 답안 언어와 요구한 개수도 문항마다 달랐다.</p><p class="sources"><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#sc-10-5">10장 영어 단답 풀기</a></p></section>
+</div><p class="sources"><a href="../../%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC/2026_2%ED%95%99%EA%B8%B0%20%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC.hwp">2026년 2학기 중간고사 원본 (HWP)</a></p>
+<h3 class="practice-index-title" id="practice-list">장별 전체 연습문제 풀기 (기본 60문항 + 가상 기업 사례 36문항)</h3>
+<p>6장 후반에 사례형 6문항(+예상 3문항), 7~11장과 13장에 기본 10문항 + 가상 기업 상황 5문항(+예상 3문항)을 구성해 총 117문항(예상 21 + 연습 96)을 실전처럼 풀 수 있다.</p>
+<div class="quiz-links"><a href="%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#scenario-practice">6장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/07%EC%9E%A5.html#practice">7장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/08%EC%9E%A5.html#practice">8장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/09%EC%9E%A5.html#practice">9장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/10%EC%9E%A5.html#practice">10장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/11%EC%9E%A5.html#practice">11장</a><a href="%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90/13%EC%9E%A5.html#practice">13장</a></div></section></main></body>
+</html>
