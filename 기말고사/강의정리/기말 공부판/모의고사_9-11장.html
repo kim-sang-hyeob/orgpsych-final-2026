@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="ko">
+<head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9~11장 실전 모의고사 (45문항) · 조직심리학 기말</title>
+<style>
+
+:root{color-scheme:light;--paper:#f7f8f4;--white:#fff;--ink:#172623;--muted:#4d5d57;--rule:#d8e0d8;--accent:#18604d;--accent-dark:#104739;--cue:#edf5ef;--scope:#f7edd6;--scope-edge:#8b6426}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--accent-dark);text-underline-offset:3px}a:hover{color:#0b382b}a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #2a806a;outline-offset:3px}
+a,button{-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.3;letter-spacing:-.028em}
+header.hero{max-width:1200px;margin:auto;padding:54px 36px 28px}
+.eyebrow{color:var(--accent);font-size:.88rem;font-weight:740;letter-spacing:.02em}
+.hero h1{font-size:clamp(2.15rem,5vw,3.5rem);font-weight:790;margin:6px 0 9px}
+.subtitle{color:var(--muted);font-size:1.05rem}
+.scope{max-width:1200px;margin:0 auto;padding:0 36px 22px}
+.scope p{background:var(--scope);border-left:3px solid var(--scope-edge);padding:10px 16px;border-radius:0 8px 8px 0;color:#493715}
+.shell{max-width:1200px;margin:auto;display:grid;grid-template-columns:225px minmax(0,1fr);gap:35px;padding:8px 36px 96px}
+nav{align-self:start;position:sticky;top:20px;padding:20px 0 0}
+nav h2{font-size:.94rem;margin:0 0 8px;color:var(--muted)}
+nav ol{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+nav a{display:flex;gap:.65rem;padding:8px 5px;border-bottom:1px solid var(--rule);text-decoration:none;font-size:.91rem;line-height:1.45}
+nav a span{font-feature-settings:"tnum";color:var(--accent);font-weight:740;min-width:1.55rem}
+nav a:hover{background:var(--cue)}
+main{min-width:0}
+article{padding:27px 0 30px;border-top:1px solid var(--rule);scroll-margin-top:13px}
+article:first-child{border-top:0;padding-top:14px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:13px}
+.page{color:var(--accent);font-size:.91rem;font-weight:750;white-space:nowrap}
+article h2,.closing h2{font-size:clamp(1.37rem,3.3vw,1.93rem);font-weight:760}
+.slide{margin:0 0 19px;background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:1800/1013;object-fit:contain}
+.notes > h3,.lecture > h3{font-size:1rem;font-weight:745;margin:0 0 8px}
+.notes p{margin:0 0 10px}
+.notes ul,.notes ol{padding-left:1.55em;margin:7px 0 12px}
+.notes li+li{margin-top:5px}
+.terms{display:grid;grid-template-columns:max-content 1fr;border-block:1px solid var(--rule);margin:9px 0 12px}
+.terms dt,.terms dd{margin:0;padding:7px 11px;border-bottom:1px solid var(--rule)}
+.terms dt{font-weight:700}
+.terms dt span{display:block;font-size:.83rem;color:var(--muted);font-weight:500}
+.terms :nth-last-child(-n+2){border:0}
+table{border-collapse:collapse;width:100%;margin:9px 0 12px;text-align:left;background:#fff}
+th,td{border:1px solid var(--rule);padding:8px 11px;vertical-align:top}
+th{background:var(--cue)}
+.lecture{background:var(--cue);border-left:3px solid #49876e;border-radius:0 8px 8px 0;padding:12px 16px;margin:16px 0 12px}
+.lecture ul{padding:0;list-style:none;margin:0}
+.lecture li+li{margin-top:10px;border-top:1px solid #ceded3;padding-top:8px}
+.lecture p{margin-top:1px}
+.clip{font-size:.86rem;font-weight:720;color:var(--accent-dark)}
+.review{border-top:1px solid var(--rule);padding-top:9px;margin-top:12px}
+.review strong{margin-right:7px}
+.sources{font-size:.89rem;color:var(--muted)}
+.closing{border-top:1px solid var(--rule);padding-top:22px;scroll-margin-top:13px}
+.closing p{margin:9px 0}
+.closing ul{margin:7px 0 16px;padding-left:1.4em}
+.playback[hidden]{display:none}
+.playback{background:#fff;border-top:1px solid var(--rule);box-shadow:0 -8px 24px #1733251a;position:fixed;z-index:3;bottom:0;left:0;right:0;padding:9px 18px}
+.playback-inner{max-width:1130px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.playback strong{flex:1;font-size:.9rem;min-width:150px}
+.playback audio{height:38px;width:min(390px,100%);flex:2}
+button{border:1px solid var(--rule);border-radius:6px;padding:5px 10px;background:#fff;color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer}
+.playback-status{font-size:.85rem;color:var(--muted);flex-basis:100%}
+.playback-status:empty{display:none}
+@media(max-width:800px){.shell{grid-template-columns:minmax(0,1fr);gap:12px;padding-inline:20px}nav{position:static;padding-top:2px}nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}header.hero{padding:36px 20px 17px}.scope{padding:0 20px 13px}}
+@media(max-width:440px){body{font-size:15px}.shell{padding-inline:14px}header.hero,.scope{padding-inline:14px}.section-head{gap:8px}nav ol{grid-template-columns:1fr}.terms{grid-template-columns:1fr}.terms dt{border-bottom:0;padding-bottom:0}.terms dd{padding-top:1px}.terms :nth-last-child(2){border:0}.lecture{padding:10px 12px}.playback audio{flex:1 1 100%;order:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:#fff;font-size:11pt}.shell{display:block;padding:0}.hero,.scope{padding:0 0 14px!important}nav,.playback{display:none!important}article{break-before:page}.slide{max-width:170mm;break-inside:avoid}.lecture,table,dl{break-inside:avoid}}
+
+.chapter-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:.91rem;margin:0 0 12px}
+.chapter-nav a{padding:2px 0}
+nav{max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.gap{font-size:.88rem;color:var(--muted);border-left:2px solid var(--rule);padding:3px 0 3px 11px;margin:10px 0 0}
+.source-row{padding-left:0;list-style:none;margin-top:14px}
+.source-row li{margin:4px 0}
+.index-main{max-width:1200px;margin:auto;padding:8px 36px 70px}
+.index-main h2{font-size:1.25rem;margin:13px 0}
+.index-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.index-list li{border-bottom:1px solid var(--rule)}
+.index-list a{display:grid;grid-template-columns:60px 1fr auto;align-items:center;gap:5px 16px;padding:12px 7px;text-decoration:none}
+.index-list a:hover{background:var(--cue)}
+.index-list .chapter-number{font-weight:750;color:var(--accent)}
+.index-list .chapter-summary{display:block;color:var(--muted);font-size:.92rem}
+.index-list .chapter-size{color:var(--muted);font-size:.87rem;white-space:nowrap}
+@media(max-width:800px){nav{max-height:280px}.index-main{padding-inline:20px}.index-list a{grid-template-columns:44px 1fr}.index-list .chapter-size{grid-column:2}}
+
+.practice,.exam-index{border-top:1px solid var(--rule);padding-top:24px;margin-top:24px;scroll-margin-top:12px}
+.practice h2,.exam-index h2{font-size:clamp(1.38rem,3vw,1.85rem);margin:0 0 10px}
+.practice-intro,.question-no,.quiz-sources,.write-answer{font-size:.9rem;color:var(--muted)}
+.question{padding:21px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.question-no{font-weight:720;color:var(--accent);margin-bottom:5px}
+.question h3{font-size:1.1rem;line-height:1.55;margin-bottom:10px}
+.options{display:grid;gap:5px}
+.options label{display:flex;gap:10px;align-items:baseline;padding:7px 12px;line-height:1.6;border-radius:6px;background:var(--white);border:1px solid var(--rule);cursor:pointer}
+.options label:has(:checked){background:var(--cue);border-color:var(--accent)}
+.options input{accent-color:var(--accent);flex:none;margin:0}
+.write-answer{display:block}
+.write-answer textarea{display:block;width:100%;font:inherit;font-size:1rem;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;color:var(--ink);background:#fff;resize:vertical}
+.solution{margin-top:12px}
+.solution summary{display:list-item;width:fit-content;color:var(--accent-dark);cursor:pointer;font-weight:650;padding:4px 0}
+.solution summary:focus-visible,.write-answer textarea:focus-visible,.options input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.solution-body{background:var(--cue);padding:12px 16px;margin-top:5px;border-radius:7px}
+.solution-body p+p{margin-top:5px}
+.verdict{font-weight:700}.verdict:empty{display:none}
+.quiz-sources a{display:inline-block;padding:2px 0}
+.slide-clue{padding:10px 14px;border-inline-start:3px solid var(--scope-edge);margin-top:12px;background:#fcf6e9}
+.slide-clue h3{font-size:1rem}.slide-clue a{display:inline-block;margin-top:4px}
+.analogy{border-top:1px solid var(--rule);padding-top:8px;font-size:.93rem}
+.expected-index{margin:25px 0}.expected-index h2{margin-bottom:6px}
+.expected-index ul{padding-left:0;list-style:none;margin-top:12px}
+.expected-index li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;border-top:1px solid var(--rule);padding:9px 0}
+.expected-index li strong{min-width:3em}.expected-index a{font-size:.94rem}
+.exam-index p{max-width:85ch}
+.exam-index .exam-stat{color:var(--accent-dark);margin-bottom:8px}
+.exam-patterns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px;margin:22px 0 12px}
+.exam-patterns h3,.practice-index-title{font-size:1.04rem;margin-bottom:6px}
+.practice-index-title{margin-top:22px}
+.quiz-links{display:flex;flex-wrap:wrap;gap:6px 10px;margin:10px 0 18px}
+.quiz-links a{display:inline-block;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:5px 13px}
+@media(max-width:750px){.exam-patterns{grid-template-columns:1fr;gap:12px}}
+@media print{.question{break-inside:avoid}.practice{break-before:page}}
+
+
+.q-toolbar{position:sticky;top:0;z-index:5;background:rgba(247,248,244,.96);backdrop-filter:blur(6px);border:1px solid var(--rule);border-radius:9px;padding:10px 14px;margin:12px 0 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:.88rem}
+.q-toolbar .q-stat{font-weight:700;color:var(--accent-dark);margin-right:auto}
+.q-toolbar button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.q-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.q-actions button{font-size:.82rem;padding:4px 9px;border-radius:6px}
+.q-actions button.is-done{background:var(--cue);border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+.q-actions button.is-del{background:#fdecec;border-color:#c94a4a;color:#9b1c1c;font-weight:700}
+.question.q-hidden{display:none}
+.question.q-dimmed{opacity:.52;background:#f0f2ee;padding-inline:12px;border-radius:8px;margin-block:6px}
+.question.q-marked-del{border-left:4px solid #c94a4a;padding-left:12px;background:#fff8f8}
+.q-actions button.is-retry{background:#fef3c7;border-color:#d97706;color:#92400e;font-weight:700}
+.q-toolbar button.retry-active{background:#d97706;color:#fff;border-color:#b45309}
+.question.q-marked-retry{border-left:4px solid #d97706;padding-left:12px;background:#fffbeb;border-radius:0 8px 8px 0}
+.q-toast{font-size:.82rem;color:var(--accent-dark);font-weight:650}
+@media print{.q-toolbar,.q-actions{display:none!important}}
+
+.mock-group-title{font-size:1.25rem;color:var(--accent-dark);margin:28px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+</style>
+</head>
+<body data-page-key="모의고사_9-11장">
+<header class="hero">
+  <div class="chapter-nav" aria-label="단원 이동"><a href="../%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90.html">← 전체 목차</a><a href="%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC_6-8%EC%9E%A5.html">6~8장 모의고사</a><a href="09%EC%9E%A5.html">9장</a><a href="10%EC%9E%A5.html">10장</a><a href="11%EC%9E%A5.html">11장</a></div>
+  <p class="eyebrow">조직심리학 기말 실전 모의고사</p>
+  <h1>9~11장 실전 모의고사 (45문항)</h1>
+  <p class="subtitle">리더십 I · II · III 전 범위 (가상 기업 상황 · 틀린 것 고르기 · 영문 척도 · 단답 · O/X)</p>
+</header>
+<section class="scope" aria-label="사용 안내"><p>헷갈리거나 틀린 문제는 <strong>🔁 다시 풀기 체크</strong> 후 상단의 <strong>🔁 다시 풀 문제만 보기</strong> + <strong>🔄 답안 초기화</strong>로 모아 다시 풀 수 있습니다. 다 푼 문제는 <strong>✓ 다 풀음 · 숨기기</strong>로 치우고(자동 저장), 아예 지우고 싶은 문제는 <strong>🗑 영구 삭제 체크</strong> 후 <strong>삭제 ID 복사</strong>로 보내주시면 영구 삭제해 드립니다.</p></section>
+<main class="index-main">
+<section class="practice" id="mock-exam-9-11" aria-labelledby="mock-911-head" style="border-top:0;padding-top:0;margin-top:0">
+<h2 id="mock-911-head" style="position:absolute;left:-9999px">9~11장 실전 모의고사</h2>
+<div class="quiz-links" style="margin-bottom:6px"><a href="#part-9">9장 · 리더십 I (15문항)</a><a href="#part-10">10장 · 리더십 II (15문항)</a><a href="#part-11">11장 · 리더십 III (15문항)</a></div>
+<h3 class="mock-group-title" id="part-9">9장 · 리더십 I: 특성 · 행동 · 대체물 · 상황 · 권력·영향력 · LMX (1~15번, 총 15문항)</h3>
+<section class="question" id="m911-1" data-key="3">
+<p class="question-no">1번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-1-prompt">한 IT 기업의 A 대리는 공식 팀장 직책이 없지만 신제품 방향을 명확히 제시하고 동료들의 에너지를 정렬시켜 자발적인 협업을 이끌어 내고 있다. 반면 B 팀장은 예산 배분, 일정 조정, 규정 준수 통제를 빈틈없이 관리하고 있다. Zaleznik(1977) 및 리더십 정의에 비추어 이 사례에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-1-prompt"><label><input type="radio" name="m911-1" value="1"><span>① A 대리의 행동은 방향 제시·정렬·동기부여·변화에 초점을 둔 리더십(Leadership)의 핵심 기능에 가깝다</span></label><label><input type="radio" name="m911-1" value="2"><span>② B 팀장의 계획·조정·통제·자원 배분 활동은 관리(Management)의 전형적인 기능에 해당한다</span></label><label><input type="radio" name="m911-1" value="3"><span>③ A 대리는 공식 관리 직위가 없으므로 조직심리학 정의상 리더십을 발휘하고 있다고 볼 수 없다</span></label><label><input type="radio" name="m911-1" value="4"><span>④ 한 사람이 관리자(Manager)이면서 동시에 리더(Leader) 역할을 함께 수행할 수 있다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>리더십은 공유된 목표 달성을 위해 집단 구성원에게 영향을 미치는 과정(Yukl, 2006)으로, 공식 직위(권한)가 없어도 비공식적으로 발생할 수 있다. 관리와 리더십은 기능이 다르지만 한 사람 안에서 공존할 수 있다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-2">9장 PPT 2쪽</a></p></div></details></section>
+<section class="question" id="m911-2" data-key="1">
+<p class="question-no">2번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-2-prompt">사내 프로젝트 리더 공모에 지원한 세 직원이 각자 지원 동기를 밝혔다.<br>(가) 김 과장: “나는 팀원들을 이끌고 방향을 잡는 리더 역할 자체가 정말 재미있고 나답다고 느낀다.”<br>(나) 이 과장: “솔직히 부담은 되지만, 팀장을 맡으면 인사고과 가점과 승진 혜택이 커서 손익을 따져 보고 지원했다.”<br>(다) 박 과장: “내 연차와 위치상 동료들이 나를 기대하고 있고, 조직에 대한 의무감 때문에 내가 맡아야 한다고 생각했다.”<br>Chan &amp; Drasgow(2001)의 리더가 되려는 동기(MTL) 3유형을 순서대로 바르게 짝지은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-2-prompt"><label><input type="radio" name="m911-2" value="1"><span>① 정서-정체성 동기(Affective-Identity) — 계산적 동기(Calculative) — 사회적-규범적 동기(Social-Normative)</span></label><label><input type="radio" name="m911-2" value="2"><span>② 사회적-규범적 동기(Social-Normative) — 정서-정체성 동기(Affective-Identity) — 계산적 동기(Calculative)</span></label><label><input type="radio" name="m911-2" value="3"><span>③ 정서-정체성 동기(Affective-Identity) — 사회적-규범적 동기(Social-Normative) — 비계산적 동기(Noncalculative)</span></label><label><input type="radio" name="m911-2" value="4"><span>④ 계산적 동기(Calculative) — 비계산적 동기(Noncalculative) — 사회적-규범적 동기(Social-Normative)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　①</p>
+<p>리더 역할 자체를 즐기는 것은 Affective-Identity MTL, 비용과 편익(승진 가점 등)을 따지는 것은 Calculative(반대로 손익을 따지지 않고 맡는 성향이 높으면 Noncalculative) MTL, 주변의 기대와 책임감·의무감으로 맡는 것은 Social-Normative MTL이다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-4">9장 PPT 4쪽</a></p></div></details></section>
+<section class="question" id="m911-3" data-key="4">
+<p class="question-no">3번 · 9장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-3-prompt">리더 특성·발달·나이·공간 단서에 관한 최신 연구 결과로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-3-prompt"><label><input type="radio" name="m911-3" value="1"><span>① Cloutier &amp; Barling(2025)에 따르면 청소년기의 심리적 공격·폭력 등 초기 역경은 우울 증상(정신건강 악화)을 매개로 성인기 리더 지위 확률을 낮춘다</span></label><label><input type="radio" name="m911-3" value="2"><span>② Tomova Shakur 등(2024)의 164편 메타분석에서 리더의 나이는 변혁적·거래적 리더십과는 부적(−), 수동적 리더십과는 정적(+) 상관을 보였다</span></label><label><input type="radio" name="m911-3" value="3"><span>③ Li 등(2021)은 성실한 사람이 리더가 되는 방향뿐 아니라, 리더(관리자) 역할을 맡고 난 뒤 성실성이 증가하는 역방향 효과도 확인했다</span></label><label><input type="radio" name="m911-3" value="4"><span>④ Stamkou 등(2022)에 따르면 문화적 엄격성이 높거나 전염병·전쟁 같은 생태학적 위협이 점화(priming)될수록 사람들은 리더가 집단 뒤가 아니라 맨 앞에 선다고 표상한다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>Stamkou 등(2022)과 Menon 등(2010)에 따르면 일반적으로는 리더가 집단 ‘앞’에 선다고 표상하지만, 문화적 엄격성(cultural tightness)이 높거나 생태학적 위협이 점화되면 규범 강화 리더 욕구가 커져 리더를 집단 ‘뒤’(사무실 뒷자리 등)에 있다고 표상하게 된다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-6">9장 PPT 3·5·6쪽</a></p></div></details></section>
+<section class="question" id="m911-4" data-key="2">
+<p class="question-no">4번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-4-prompt">Huyghebaert-Zouaghi 등(2022)의 SDT 욕구 기반 상사 대인관계 스타일 연구를 조직 현장에 적용해 본 결과, A팀장은 부하를 강하게 압박하고 비건설적으로 비난하며 자율성을 꺾고 있었고, B팀장은 팀원들이 무슨 일을 하든 철저히 무관심하고 무질서하게 방치하며 관계적 거리를 두고 있었다. 이 사례에 대한 설명으로 옳은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-4-prompt"><label><input type="radio" name="m911-4" value="1"><span>① A팀장은 무관심형(Need indifferent), B팀장은 좌절형(Need thwarting)에 해당한다</span></label><label><input type="radio" name="m911-4" value="2"><span>② A팀장은 좌절형(Need thwarting), B팀장은 무관심형(Need indifferent)에 해당하며, 발표자 노트에서 지적하듯 무관심형이 가장 나쁜 결과를 초래할 수 있다</span></label><label><input type="radio" name="m911-4" value="3"><span>③ B팀장은 구성원에게 간섭하지 않으므로 SDT의 자율성 욕구를 가장 잘 충족시키는 지지형(Need supportive)이다</span></label><label><input type="radio" name="m911-4" value="4"><span>④ 좌절형과 무관심형은 모두 Lewin(1939)의 민주형(Democratic) 리더십의 하위 유형이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>압박·비건설적 비난으로 욕구를 적극 위협하는 것은 좌절형(Need thwarting), 방치·무관심·무질서·관계적 거리두기로 욕구를 무시하는 것은 무관심형(Need indifferent)이다. 특히 발표자 노트에서 강조하듯 무관심형이 가장 나쁜 결과를 초래할 수 있다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-8">9장 PPT 8쪽</a></p></div></details></section>
+<section class="question" id="m911-5" data-key="2">
+<p class="question-no">5번 · 9장 · 연구/개념 · 4지선다</p>
+<h3 id="m911-5-prompt">행동적 접근(오하이오 주립대, 미시간대, Yukl의 분류체계)에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-5-prompt"><label><input type="radio" name="m911-5" value="1"><span>① 오하이오 주립대(OSU) 연구는 구조 주도(Initiating structure)와 배려(Consideration)를 서로 독립된 2차원으로 보았으나, 미시간대 연구는 초기 생산지향과 종업원지향을 1차원의 양극으로 가정했다</span></label><label><input type="radio" name="m911-5" value="2"><span>② Judge 등(2004)의 메타분석에서 오하이오 연구의 구조 주도는 ‘리더 만족’을, 배려는 ‘리더 효과성’을 각각 가장 잘 예측했다</span></label><label><input type="radio" name="m911-5" value="3"><span>③ Yukl 등(2012)은 기존 과업지향·관계지향 2분법에 변화지향(Change-oriented)과 외부지향(External)을 추가해 4대 메타 범주를 제시했다</span></label><label><input type="radio" name="m911-5" value="4"><span>④ 팀장이 외부 파트너와 네트워킹하고 산업 환경 변화를 모니터링하며 조직을 대외적으로 대표하는 행동은 Yukl의 ‘외부지향(External)’ 범주에 해당한다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Judge 등(2004) 메타분석의 핵심 결과는 정반대다! 배려(Consideration)가 ‘리더 만족’을 가장 잘 예측했고, 구조 주도(Initiating structure)가 ‘리더 효과성’을 가장 잘 예측했다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-9">9장 PPT 9~10쪽</a></p></div></details></section>
+<section class="question" id="m911-6" data-key="3">
+<p class="question-no">6번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-6-prompt">Kerr &amp; Jermier(1978)의 리더십 대체물(Substitutes for Leadership) 이론에 비추어 다음 세 직장 상황을 해석한 것으로 옳은 것은?<br>(가) 생산 라인 모니터가 작업 품질과 오류 여부를 실시간으로 자동 피드백한다.<br>(나) 부하 직원이 업무 자체에 매우 높은 내적 동기(intrinsic motivation)를 가지고 있다.<br>(다) 해외 원격 근무로 인해 상사와 부하가 물리적으로 멀리 분리되어 있다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-6-prompt"><label><input type="radio" name="m911-6" value="1"><span>① (가)의 자동 피드백은 관계지향 리더십만 대체하고 과업지향 리더십에는 영향이 없다</span></label><label><input type="radio" name="m911-6" value="2"><span>② (나)의 내적 동기는 과업지향 리더십만 대체하고 관계지향 리더십은 대체하지 못한다</span></label><label><input type="radio" name="m911-6" value="3"><span>③ (다)의 물리적 분리(Spatial distance)는 과업지향과 관계지향 리더십 모두의 영향을 무력화·차단하는 중화요인(Neutralizer)으로 작용한다</span></label><label><input type="radio" name="m911-6" value="4"><span>④ Podsakoff 등(1993)의 실증 검증은 리더십 대체물 모형의 조절(대체) 효과가 매우 일관되게 지지된다고 결론지었다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>표 암기 핵심: 자동 피드백·고도로 구조화된 과업 = 과업지향만 대체 / 부하의 내적 동기 = 관계지향만 대체 / 전문성·집단 응집력 = 둘 다 대체 / 물리적 분리(Spatial distance) = 둘 다 중화요인(Neutralizer)! 또한 Podsakoff 등(1993)은 조절(대체) 효과가 일관되게 지지되지 않았다고 지적했다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-11">9장 PPT 11~12쪽</a></p></div></details></section>
+<section class="question" id="m911-7" data-key="4">
+<p class="question-no">7번 · 9장 · 연구/개념 · 4지선다</p>
+<h3 id="m911-7-prompt">상황 접근(Contingency Approach) 리더십 이론들에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-7-prompt"><label><input type="radio" name="m911-7" value="1"><span>① Fiedler는 LPC 척도로 측정되는 리더의 스타일(과업지향 vs 관계지향)이 쉽게 바뀌지 않는 고정적 특성에 가깝다고 보았다</span></label><label><input type="radio" name="m911-7" value="2"><span>② Fiedler의 상황적합 모형에서 상황 호의성이 매우 높거나 매우 낮을 때는 과업지향(저 LPC) 리더가, 중간 정도일 때는 관계지향(고 LPC) 리더가 효과적이다</span></label><label><input type="radio" name="m911-7" value="3"><span>③ Fiedler가 제시한 상황 호의성의 3요소는 중요도 순으로 리더-구성원 관계, 과업 구조, 지위 권력이다</span></label><label><input type="radio" name="m911-7" value="4"><span>④ Hersey &amp; Blanchard의 상황적 리더십 모형은 기업 교육에서 유명할 뿐 아니라, 부하 준비도와 리더 스타일의 적합성이 효과성을 높인다는 핵심 예측에 대한 경험적 지지도 매우 강력하다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>Hersey & Blanchard 모형은 실무·기업 교육에서 매우 유명하지만, 부하의 역량·헌신(발달 수준)과 처방된 리더십 스타일 간의 적합성(fit)이 실제 효과성을 높인다는 핵심 예측에 대한 경험적·학술적 지지는 상당히 제한적이다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-14">9장 PPT 13~14쪽</a></p></div></details></section>
+<section class="question" id="m911-8" data-key="2">
+<p class="question-no">8번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-8-prompt">House의 경로-목표 이론(Path-Goal Theory)을 두 팀에 적용하려 한다.<br>(가) 업무 절차와 기준이 이미 명확한 숙련 회계팀에 새 팀장이 부임해 세부 작업 순서를 일일이 통제하는 지시적(directive) 행동을 강화했다.<br>(나) 단순 반복 작업과 고객 응대 스트레스로 좌절감이 큰 콜센터 팀의 팀장이 어떤 리더십 행동을 보여야 할지 고민 중이다.<br>경로-목표 이론에 따른 진단으로 가장 옳은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-8-prompt"><label><input type="radio" name="m911-8" value="1"><span>① (가)는 지시적 행동이 과업 명확성을 더 높여 긍정적 효과가 극대화되며, (나)에도 지시적 행동이 가장 적합하다</span></label><label><input type="radio" name="m911-8" value="2"><span>② (가)처럼 과업이 이미 명확할 때 지시적 행동을 쓰면 오히려 부정적 효과가 나타날 수 있으며, (나)처럼 반복적·고스트레스 업무에는 지원적(supportive) 행동이 가장 효과적이다</span></label><label><input type="radio" name="m911-8" value="3"><span>③ (나)처럼 반복적이고 좌절이 큰 업무에는 도전적 목표를 강하게 부여하는 성취지향적(achievement-oriented) 행동이 가장 적합하다</span></label><label><input type="radio" name="m911-8" value="4"><span>④ 경로-목표 이론은 Adams의 형평이론을 리더십에 직접 적용한 이론이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>경로-목표 이론은 Vroom의 기대이론(VIE)을 리더십에 적용한 이론이다. 지시적 행동은 과업이 모호할 때 효과적이지만 이미 명확할 때는 오히려 부정적 효과가 난다. 반복적·고스트레스 업무에는 지원적 행동, 역량·열의 높은 팀에는 참여적 행동, 모호·복잡한 과업에는 성취지향적 행동이 효과적이다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-15">9장 PPT 15쪽</a></p></div></details></section>
+<section class="question" id="m911-9" data-key="3">
+<p class="question-no">9번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-9-prompt">한 핀테크 기업에서 직급은 사원이지만 사내 유일하게 레거시 결제 코어 엔진을 해독하고 긴급 장애를 복구할 수 있는 개발자 C가 있다. 임원들조차 시스템 개편 회의 때 C의 기술적 판단을 신뢰하고 적극 수용한다. French &amp; Raven(1960)의 권력 원천과 의존성 관점에서 C의 권력을 가장 정확하게 설명한 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-9-prompt"><label><input type="radio" name="m911-9" value="1"><span>① 공식 직위에서 비롯된 합법적 권력(Legitimate power)이며 지위 권력에 속한다</span></label><label><input type="radio" name="m911-9" value="2"><span>② 닮고 싶고 동일시하고 싶은 매력에서 비롯된 참조 권력(Referent power)이다</span></label><label><input type="radio" name="m911-9" value="3"><span>③ 전문지식과 기술에 기반한 전문성 권력(Expert power)으로 개인 권력에 속하며, 직위가 낮아도 조직의 의존성이 높으면 강한 권력을 가질 수 있음을 보여준다</span></label><label><input type="radio" name="m911-9" value="4"><span>④ 바람직한 행동에 인센티브를 제공할 수 있는 보상 권력(Reward power)이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>French & Raven의 5권력 중 보상·강압·합법적 권력은 지위 권력, 전문성·참조 권력은 개인 권력이다. 디지털·지식노동 시대에는 공식 직위가 낮더라도 중요성·희소성·대체불가능성이 높은 핵심 전문지식을 보유하면 높은 전문성 권력을 가질 수 있다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-18">9장 PPT 17~18쪽</a></p></div></details></section>
+<section class="question" id="m911-10" data-key="4">
+<p class="question-no">10번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-10-prompt">Falbe &amp; Yukl(1992)의 영향력 방략(Influence Tactics) 연구를 바탕으로 사내 프로젝트 리더들의 설득 방식을 분석했다. 이에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-10-prompt"><label><input type="radio" name="m911-10" value="1"><span>① 협의(consultation)와 영감적 호소(inspirational appeals)는 Soft tactics에 속하며 부하의 몰입(commitment)을 이끌어낼 가능성이 가장 높다</span></label><label><input type="radio" name="m911-10" value="2"><span>② 압력(pressure)과 연합(coalition)은 Hard tactics에 속하며 부하의 저항(resistance)을 유발할 위험이 높다</span></label><label><input type="radio" name="m911-10" value="3"><span>③ 합리적 설득(rational persuasion)은 Soft/Hard 어느 쪽에도 속하지 않는 별도 범주로, 단독으로 쓰거나 Hard tactics와 결합할 때보다 Soft tactics와 함께 사용할 때 효과적이다</span></label><label><input type="radio" name="m911-10" value="4"><span>④ 압력(pressure) 방략은 주로 부하가 상사를 설득하는 상향적 영향력에 가장 빈번하게 사용된다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>Falbe & Yukl(1992)에 따르면 압력(pressure)은 주로 상사가 부하에게 쓰는 하향적 영향력(downward influence)에 사용된다. 반면 합리적 설득은 Soft tactics와 결합할 때 효과적이고, 단독이거나 Hard tactics와 결합하면 비효과적이었다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-19">9장 PPT 19쪽</a></p></div></details></section>
+<section class="question" id="m911-11" data-key="2">
+<p class="question-no">11번 · 9장 · 영문 척도 판별 · 4지선다</p>
+<h3 id="m911-11-prompt">다음은 LMX-MDM(Liden &amp; Maslyn, 1998) 영문 척도의 두 문항이다. (가)와 (나)가 측정하는 LMX 교환의 하위 차원을 순서대로 바르게 짝지은 것은?<br>(가) <em>“My supervisor would come to my defense if I were ‘attacked’ by others.”</em><br>(나) <em>“I am willing to apply extra efforts, beyond those normally required, to meet my supervisor’s work goals.”</em></h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-11-prompt"><label><input type="radio" name="m911-11" value="1"><span>① 정서(Affect) — 전문적 존중(Professional Respect)</span></label><label><input type="radio" name="m911-11" value="2"><span>② 충성(Loyalty) — 기여(Contribution)</span></label><label><input type="radio" name="m911-11" value="3"><span>③ 기여(Contribution) — 충성(Loyalty)</span></label><label><input type="radio" name="m911-11" value="4"><span>④ 전문적 존중(Professional Respect) — 정서(Affect)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>다른 사람의 공격으로부터 나를 공개적으로 방어·지지해 준다는 (가)는 충성(Loyalty), 직무기술서에 명시된 수준 이상의 추가 노력(extra efforts)을 기울이려는 의지를 묻는 (나)는 기여(Contribution)다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-21">9장 PPT 21쪽</a></p></div></details></section>
+<section class="question" id="m911-12" data-key="3">
+<p class="question-no">12번 · 9장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-12-prompt">한 영업팀의 팀장이 팀원별로 LMX 질을 크게 차등화(높은 LMX 분화)하자 팀 내 불공정 지각과 갈등이 커졌다. LMX 분화와 상대적 LMX(RLMX)에 관한 최신 연구 결과로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-12-prompt"><label><input type="radio" name="m911-12" value="1"><span>① Liang 등(2022)에 따르면 높은 LMX는 개인의 업무 스트레스를 줄여 주지만, 팀 내 LMX 분화가 크면 이 스트레스 감소 효과가 약화된다</span></label><label><input type="radio" name="m911-12" value="2"><span>② Kang 등(2023)에 따르면 높은 LMX 분화는 상사 공정성 분위기를 낮춰 팀 반생산적 행동(Team CWB)을 증가시키지만, 리더 역량(leader competence)이 높게 지각되면 이 부정 효과가 완화된다</span></label><label><input type="radio" name="m911-12" value="3"><span>③ Diebig 등(2024)에 따르면 팀 전체의 평균 LMX가 높을수록 “내가 동료보다 상사와 얼마나 가까운가(RLMX)”의 중요성이 더욱 커진다</span></label><label><input type="radio" name="m911-12" value="4"><span>④ LMX 분화 자체보다 그 차등이 실제 성과와 기여에 근거한 합리적 기준으로 공정하게 받아들여지는지가 중요하다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Diebig 등(2024)에 따르면 팀 평균보다 높은 RLMX는 심리적 긴장(strain)을 낮추지만 LMX 변산성이 크면 이 이점이 약화되며, 특히 팀 전체 평균 LMX가 ‘낮을 때’ 내가 다른 사람보다 어디에 있는가(RLMX)가 더 중요해진다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-24">9장 PPT 23~24쪽</a></p></div></details></section>
+<section class="question" id="m911-13" data-key="2">
+<p class="question-no">13번 · 9장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-13-prompt">LMX 확장 개념(LMX 중요도, TMX, LMX 일치도)에 관한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-13-prompt"><label><input type="radio" name="m911-13" value="1"><span>① LMX가 상사-부하 간 수직적 교환관계를 다루는 반면, TMX(Liden et al., 2000)는 팀 구성원들 간의 수평적 작업 관계의 전반적 질을 다룬다</span></label><label><input type="radio" name="m911-13" value="2"><span>② Lee 등(2019)의 연구에서 LMX 질과 LMX 중요도가 모두 높을 때 상사 평정 OCB가 증가하는 경로는 상호성 의무감(felt obligation)이 아니라 심리적 임파워먼트가 매개했다</span></label><label><input type="radio" name="m911-13" value="3"><span>③ Yuan 등(2023)의 메타분석에서 같은 관계에 대한 리더와 부하의 LMX 평정 일치도는 평균 ρ = .35로 높지 않았으며, 일치도가 높을수록 LMX와 과업수행·OCB의 관계가 더 강했다</span></label><label><input type="radio" name="m911-13" value="4"><span>④ Yuan 등(2023)에 따르면 위계·의무를 중시하는 수직적 집단주의 문화보다 평등·자율을 중시하는 수평적 개인주의 문화에서 LMX 일치도가 더 높았다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Lee 등(2019)에서 LMX 질 × LMX 중요도 상호작용이 상사 평정 OCB로 이어지는 경로를 매개한 변인은 ‘상호성 의무감(felt obligation)’이었으며, 심리적 임파워먼트는 매개하지 않았다!</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-25">9장 PPT 25~26쪽</a></p></div></details></section>
+<section class="question" id="m911-14">
+<p class="question-no">14번 · 9장 · 단답(한국어/영어)</p>
+<h3 id="m911-14-prompt">권력의 핵심은 의존성(Dependency)이며, “A에 대한 B의 의존성이 클수록 A의 권력이 커진다.” 이때 의존성을 구성하는 세 가지 요소는 중요성(Importance), 희소성(Scarcity), 그리고 무엇인가?</h3>
+<label class="write-answer">답안 작성<textarea rows="2" placeholder="예: 한국어 또는 영어 용어 입력"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　대체불가능성 (Non-substitutability)</p>
+<p>의존성의 3요소는 ① 중요성(Importance), ② 희소성(Scarcity), ③ 대체불가능성(Non-substitutability)이다. 다른 대안으로 쉽게 바꿀 수 없을수록 권력이 커진다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-18">9장 PPT 18쪽</a></p></div></details></section>
+<section class="question" id="m911-15" data-key="2">
+<p class="question-no">15번 · 9장 · 연구 결과 · O/X</p>
+<h3 id="m911-15-prompt">McClelland 등(1982)에 따르면, 효과적인 리더는 권력(power) 욕구, 성취(achievement) 욕구, 그리고 구성원들과 원만하고 친밀한 관계를 유지하려는 유친(affiliation) 욕구가 세 가지 모두 매우 높아야 한다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-15-prompt"><label><input type="radio" name="m911-15" value="1"><span>O (맞다)</span></label><label><input type="radio" name="m911-15" value="2"><span>X (틀리다)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　X (틀리다)</p>
+<p>McClelland 등(1982)에 따르면 효과적 리더는 권력 욕구와 성취 욕구는 적당히 높고, 유친(affiliation) 욕구는 낮아야 한다. 유친 욕구가 너무 높으면 남의 눈치를 보느라 공정하고 단호한 결정을 내리기 어렵다.</p>
+<p class="quiz-sources"><a href="09%EC%9E%A5.html#slide-4">9장 PPT 4쪽</a></p></div></details></section>
+<h3 class="mock-group-title" id="part-10">10장 · 리더십 II: 변혁적·카리스마·진정성·서번트·윤리 · 인과 착각 · ILT · 팔로워십 (16~30번, 총 15문항)</h3>
+<section class="question" id="m911-16" data-key="3">
+<p class="question-no">16번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-16-prompt">한 소프트웨어 기업의 팀장이 매주 회고 회의에서 “우리가 지난 3년간 당연하게 써 온 배포 절차에 숨은 비효율은 없을까? 기존 가정을 완전히 깨는 새로운 대안을 자유롭게 제안해 보자”며 팀원들에게 답을 대신 주기보다 스스로 창의적 해법을 고민하도록 독려했다. Bass(1985) 변혁적 리더십의 네 가지 I(Four I’s) 중 이 사례와 가장 직접적으로 관련된 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-16-prompt"><label><input type="radio" name="m911-16" value="1"><span>① 이상화된 영향력(Idealized Influence)</span></label><label><input type="radio" name="m911-16" value="2"><span>② 영감적 동기부여(Inspirational Motivation)</span></label><label><input type="radio" name="m911-16" value="3"><span>③ 지적 자극(Intellectual Stimulation)</span></label><label><input type="radio" name="m911-16" value="4"><span>④ 개인화된 배려(Individualized Consideration)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>기존의 관행과 가정에 의문을 제기하고 창의적·새로운 방식으로 문제를 해결하도록 도전·장려하는 것은 지적 자극(Intellectual Stimulation, IS)이다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-4">10장 PPT 4쪽</a></p></div></details></section>
+<section class="question" id="m911-17" data-key="2">
+<p class="question-no">17번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-17-prompt">전범위 리더십 이론(Full-Range Leadership) 관점에서 세 팀장의 관리 방식을 비교했다.<br>(가) A팀장은 오류나 기준 일탈이 발생하기 전에 업무 지표를 사전에 감시하다 이상 징후가 보이면 즉시 개입한다.<br>(나) B팀장은 평소엔 지켜보다가 납기 지연이나 대형 클레임 등 심각한 문제가 터진 뒤에야 사후적으로 개입한다.<br>(다) C팀장은 중요한 의사결정이 필요할 때도 자리를 피하고 책임을 방기한다.<br>(가), (나), (다)에 해당하는 리더십 행동을 순서대로 바르게 짝지은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-17-prompt"><label><input type="radio" name="m911-17" value="1"><span>① 조건적 보상 — 적극적 예외관리 — 소극적 예외관리</span></label><label><input type="radio" name="m911-17" value="2"><span>② 적극적 예외관리(Active MBE) — 소극적 예외관리(Passive MBE) — 자유방임형(Laissez-faire)</span></label><label><input type="radio" name="m911-17" value="3"><span>③ 소극적 예외관리(Passive MBE) — 적극적 예외관리(Active MBE) — 조건적 보상</span></label><label><input type="radio" name="m911-17" value="4"><span>④ 적극적 예외관리(Active MBE) — 자유방임형(Laissez-faire) — 소극적 예외관리(Passive MBE)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>사전 감시 후 개입 = 적극적 예외관리(Active MBE), 문제가 심각해진 뒤 사후 개입 = 소극적 예외관리(Passive MBE), 책임 회피·부재 = 자유방임형(Laissez-faire)이다. 또한 변혁적 리더십은 거래적 리더십을 대체하지 않으며 효과적 리더는 함께 사용한다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-5">10장 PPT 5쪽</a></p></div></details></section>
+<section class="question" id="m911-18" data-key="3">
+<p class="question-no">18번 · 10장 · 연구/개념 · 4지선다</p>
+<h3 id="m911-18-prompt">변혁적·카리스마적 리더십 연구에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-18-prompt"><label><input type="radio" name="m911-18" value="1"><span>① 변혁적 리더십의 네 가지 I 중 이상화된 영향력(II)과 영감적 동기부여(IM)는 (귀인된) 카리스마로 묶이며, Lowe 등(1996) 메타분석에서 부하 평정 효과성과 높은 상관을 보였다</span></label><label><input type="radio" name="m911-18" value="2"><span>② Waldman 등(2001)에 따르면 카리스마적 리더십은 환경 불확실성이 높을 때 효과적이지만, 불확실성이 낮을 때는 비효과적일 수 있다</span></label><label><input type="radio" name="m911-18" value="3"><span>③ Towler(2003)의 연구에 따르면 카리스마는 선천적으로 타고나는 성격일 뿐이므로, 소통 방식이나 비전 전달을 교육·훈련으로 개발하는 것은 불가능하다</span></label><label><input type="radio" name="m911-18" value="4"><span>④ Conger(1989)는 부정적 카리스마의 문제점으로 자기 능력 과대평가(비현실적 계획), 비전 홍보 편중 및 실행 소홀, 유능한 부하·후계자 미육성을 지적했다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Towler(2003)는 카리스마적 소통 방식과 비전 내용을 교육·훈련을 통해 개발할 수 있음을 실증했다(타고나기만 하는 특성이 아님!).</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-6">10장 PPT 4·6·7쪽</a></p></div></details></section>
+<section class="question" id="m911-19" data-key="3">
+<p class="question-no">19번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-19-prompt">한 바이오 기업의 연구소장은 신약 개발 지속 여부를 결정하기 전, 자신의 원래 가설에 반대하는 주니어 연구원들의 비판적 의견을 먼저 요청해 경청하고 유리·불리한 모든 객관적 임상 데이터를 공평하게 검토한 뒤 결정을 내렸다. Walumbwa 등(2008) 진정성 리더십(Authentic Leadership)의 4요소 중 이 사례와 가장 직접적으로 관련된 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-19-prompt"><label><input type="radio" name="m911-19" value="1"><span>① 자기 인식(Self-awareness)</span></label><label><input type="radio" name="m911-19" value="2"><span>② 관계의 투명성(Relational transparency)</span></label><label><input type="radio" name="m911-19" value="3"><span>③ 균형 잡힌 처리(Balanced processing)</span></label><label><input type="radio" name="m911-19" value="4"><span>④ 내면화된 도덕적 관점(Internalized moral perspective)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>반대 의견을 적극 청취하고 결정 전 모든 객관적 자료와 옵션을 편향 없이 공평하게 검토하는 것은 균형 잡힌 처리(Balanced processing)다. 참고로 자기 인식(Self-awareness)은 다른 세 요소 개발의 전제조건이며, Alvesson & Einola(2019)는 진정성과 윤리성·효과성을 혼동하는 문제를 비판했다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-8">10장 PPT 8쪽</a></p></div></details></section>
+<section class="question" id="m911-20" data-key="4">
+<p class="question-no">20번 · 10장 · 영문 척도/개념 · 4지선다</p>
+<h3 id="m911-20-prompt">다음 영문 척도 문항(Liden et al., 2015, SL-7)이 측정하는 리더십 유형에 대한 설명으로 틀린 것은?<br><em>“My leader puts my best interests ahead of his/her own.” / “My leader makes my career development a priority.”</em></h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-20-prompt"><label><input type="radio" name="m911-20" value="1"><span>① Greenleaf(1970)가 제안한 서번트 리더십(Servant Leadership)으로, 이끄는 것보다 섬기는 것을 우선시한다</span></label><label><input type="radio" name="m911-20" value="2"><span>② 변혁적 리더십이 조직 목표와 변혁에 일차적 초점을 두는 반면, 이 리더십은 구성원·고객·공동체의 성장과 이익을 앞세운다</span></label><label><input type="radio" name="m911-20" value="3"><span>③ Barbuto &amp; Wheeler(2006)는 이타적 소명, 정서적 치유, 지혜, 설득적 매핑, 조직 청지기정신의 5차원으로 정리했다</span></label><label><input type="radio" name="m911-20" value="4"><span>④ 다수의 엄밀한 인과 실험을 통해 이 리더십이 높은 조직 성과와 직무만족을 인과적으로 만들어낸다는 점이 이미 확고히 입증되어 인과관계 한계가 없다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>PPT 10쪽 핵심 비판: 서번트 리더십과 성과·만족 간 정적 상관을 보고한 연구는 많지만, 서번트 리더십이 그 결과를 ‘인과적으로’ 만들어냈다는 경험적 근거는 아직 약하다는 한계가 있다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-10">10장 PPT 9~10쪽</a></p></div></details></section>
+<section class="question" id="m911-21" data-key="2">
+<p class="question-no">21번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-21-prompt">한 금융사의 지점장은 개인적으로 매우 정직하고 성실하며 직원들에게도 예의 바르다. 그러나 실적 경쟁 속에서 일부 직원이 고객에게 위험을 숨기고 상품을 판매하는 것을 알면서도 별다른 징계를 하지 않고, 평소 윤리 기준을 강조하거나 윤리적 행동을 보상하는 장치도 두지 않는다. Treviño &amp; Brown(2004)의 윤리적 리더십 관점에서 이 지점장을 가장 정확하게 평가한 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-21-prompt"><label><input type="radio" name="m911-21" value="1"><span>① 개인의 도덕성이 훌륭하므로 별도의 관리 조치가 없어도 윤리적 리더십을 충분히 발휘하고 있다</span></label><label><input type="radio" name="m911-21" value="2"><span>② 도덕적 인간(Moral Person) 측면은 갖췄을 수 있으나, 윤리 소통·보상·징계·역할모델을 수행하는 도덕적 관리자(Moral Manager) 역할이 결여되어 윤리적 리더로 보기 어렵다</span></label><label><input type="radio" name="m911-21" value="3"><span>③ 직원들에게 자율성을 최대한 부여했으므로 진정성 리더십과 윤리적 리더십이 모두 높다</span></label><label><input type="radio" name="m911-21" value="4"><span>④ 윤리적 리더십은 개인의 도덕성(Moral Person)만 평가하며 조직 내 징계나 보상 운영은 거래적 리더십의 영역이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Treviño & Brown(2004)의 윤리적 리더십은 Moral Person + Moral Manager 두 기둥이 모두 필요하다. 개인적으로 정직한 것만으로는 부족하며, 윤리 소통·윤리적 행동 보상·부당행위 징계·역할모델 수행이라는 Moral Manager 역할이 필수다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-12">10장 PPT 12쪽</a></p></div></details></section>
+<section class="question" id="m911-22" data-key="2">
+<p class="question-no">22번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-22-prompt">한 기업의 스타 영업본부장이 허위 계약을 통해 실적을 부풀린 사실이 드러났다. 임원 회의에서 A이사는 “허위 계약은 명백한 잘못이지만, 그가 회사를 업계 1위로 끌어올린 영업 능력과 성과는 윤리 문제와 별개로 인정해야 한다”고 주장했다. 반면 B이사는 “치열한 시장에서 그 정도 관행은 다른 회사도 다 하는 일이고 상황이 어쩔 수 없었다”며 잘못 자체를 축소했다. A이사와 B이사의 심리적 추론 기제를 순서대로 바르게 짝지은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-22-prompt"><label><input type="radio" name="m911-22" value="1"><span>① 도덕적 합리화(Moral rationalization) — 도덕적 분리(Moral decoupling)</span></label><label><input type="radio" name="m911-22" value="2"><span>② 도덕적 분리(Moral decoupling) — 도덕적 합리화(Moral rationalization)</span></label><label><input type="radio" name="m911-22" value="3"><span>③ 비윤리적 친조직 행동(UPB) — 도덕적 분리(Moral decoupling)</span></label><label><input type="radio" name="m911-22" value="4"><span>④ 손익 중심 사고(Bottom-line mentality) — 도덕적 분리(Moral decoupling)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Bhattacharjee 등(2013)에 따르면 도덕적 분리(Moral decoupling)는 잘못 자체를 부정하지 않으면서 도덕성 판단과 성과(능력) 판단을 분리하는 추론이고, 도덕적 합리화(Moral rationalization)는 비윤리적 행위 자체를 변명·축소·정당화하는 추론이다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-13">10장 PPT 13쪽</a></p></div></details></section>
+<section class="question" id="m911-23">
+<p class="question-no">23번 · 10장 · 단답(영어)</p>
+<h3 id="m911-23-prompt">재무적 숫자 성과에만 몰두하는 Bottom-line mentality가 강할 때 자주 나타나며, “회사의 이익을 위해서 한 일”이라는 의도로 제품 결함을 은폐하거나 데이터를 조작하는 비윤리적 친조직 행동을 뜻하는 영문 약어(또는 영문 전체 명칭)를 쓰시오.</h3>
+<label class="write-answer">답안 작성<textarea rows="2" placeholder="예: 영문 약어 3글자 또는 전체 영문명"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　UPB (Unethical Pro-Organizational Behavior)</p>
+<p>UPB(Unethical Pro-Organizational Behavior)는 개인의 사익이 아니라 조직에 이익이 될 의도로 저지르는 비윤리적 행위다. Bottom-line mentality(Bonner et al., 2017)가 이를 촉진한다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-13">10장 PPT 13쪽</a></p></div></details></section>
+<section class="question" id="m911-24" data-key="1">
+<p class="question-no">24번 · 10장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-24-prompt">Fischer 등(2024, 2026)의 ‘긍정적 리더십과 인과 착각(Causal Illusion)’ 실험에 대한 설명으로 가장 옳은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-24-prompt"><label><input type="radio" name="m911-24" value="1"><span>① 관찰자에게 리더의 실제 행동은 완전히 동일하게 제시하되 ‘과거 성공 성과 정보’나 ‘가치 일치 정보’만 달리 주어도, 리더를 훨씬 더 진정성·윤리적·서번트하게 평정하는 인과 착각이 나타났다</span></label><label><input type="radio" name="m911-24" value="2"><span>② 변혁적·진정성·서번트·윤리적 리더십 척도는 서로 완벽하게 변별되어 개념 중복 문제가 거의 없다</span></label><label><input type="radio" name="m911-24" value="3"><span>③ 관찰자는 과거 성과 정보의 영향을 거의 받지 않고 오직 리더의 객관적 행동만을 분리해 정확히 평정했다</span></label><label><input type="radio" name="m911-24" value="4"><span>④ 연구자들은 해결책으로 “리더는 윤리적이다” 같은 포괄적·평가적 설문 문항을 더 늘릴 것을 권고했다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　①</p>
+<p>Fischer 등(2024)은 동일한 리더 행동에서도 ① 과거 성공 성과 정보와 ② 리더-팔로워 가치 일치 정보만으로 긍정적 리더십 평정이 급등함을 보이며, “성과 → 긍정적 후광 → 높은 리더십 평정”이라는 인과 착각(causal illusion)을 경고했다. 해법은 평가적 문항 대신 관찰 가능한 구체적 행동을 분리 측정하는 것이다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-14">10장 PPT 14쪽</a></p></div></details></section>
+<section class="question" id="m911-25" data-key="4">
+<p class="question-no">25번 · 10장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-25-prompt">리더 효과 회의론과 암묵적 리더십 이론(ILT)에 관한 연구 결과로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-25-prompt"><label><input type="radio" name="m911-25" value="1"><span>① Pfeffer(1977)는 리더의 동질성, 리더 행동의 제약, 외부 환경 요인 때문에 CEO가 조직 성과의 10%도 설명하지 못한다고 보았다</span></label><label><input type="radio" name="m911-25" value="2"><span>② 암묵적 리더십 이론(ILT)에 따르면 사람들은 마음속 리더 원형(prototype)과 실제 리더의 일치 정도에 따라 “좋은 리더” 여부를 평가한다</span></label><label><input type="radio" name="m911-25" value="3"><span>③ Offermann &amp; Coats(2018)가 1994년과 2014년을 비교한 결과, 리더 원형은 안정성과 변화를 함께 보이며 2014년에는 창의성(creativity)이 새로운 주요 차원으로 부상했다</span></label><label><input type="radio" name="m911-25" value="4"><span>④ Masters-Waage 등(2025)의 2020년 미국 대선 추적 연구에서 폭정(Tyranny)과 남성성(Masculinity) 차원의 감소는 선거 정당성 수용 여부와 무관하게 오직 응답자의 정당 정체성에 의해서만 나타났다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>Masters-Waage 등(2025)에서 이상적 리더 원형 7차원 중 폭정(Tyranny)과 남성성(Masculinity)이 감소했으며, 이 변화는 정당 정체성이 아니라 ‘선거 결과의 정당성(perceived legitimacy)을 수용한 집단’에서만 나타났다!</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-15">10장 PPT 15~16쪽</a></p></div></details></section>
+<section class="question" id="m911-26" data-key="4">
+<p class="question-no">26번 · 10장 · 성질이 다른 하나 · 4지선다</p>
+<h3 id="m911-26-prompt">Sy &amp; van Knippenberg(2021)의 암묵적 리더 정서 이론(ITLEs)에서 사람들이 ‘리더에게 전형적으로 기대되는 정서(평균 높음)’와 ‘덜 전형적인 정서(평균 낮음)’로 구분한 6개 1차 요인 중 성격이 다른 하나는?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-26-prompt"><label><input type="radio" name="m911-26" value="1"><span>① 침착함(Calm)</span></label><label><input type="radio" name="m911-26" value="2"><span>② 자부심(Pride)</span></label><label><input type="radio" name="m911-26" value="3"><span>③ 명랑함(Cheer)</span></label><label><input type="radio" name="m911-26" value="4"><span>④ 분노(Anger)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>ITLEs에서 전형성이 높은 긍정 3정서는 침착함(Calm)·자부심(Pride)·명랑함(Cheer)이고, 전형성이 낮은 부정 3정서는 두려움(Fear)·분노(Anger)·후회(Remorse)다. 또한 이 관계는 고위직 리더에서만 유의했다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-17">10장 PPT 17쪽</a></p></div></details></section>
+<section class="question" id="m911-27" data-key="2">
+<p class="question-no">27번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-27-prompt">리더십 귀인 이론에 관한 다음 두 사례의 해석으로 틀린 것은?<br>(가) 대중에게 아직 잘 알려지지 않은 신임 본부장이 평범한 회의실 대신 웅장하고 경외감(awe)을 주는 대강당에서 똑같은 연설을 하자 청중들이 더 카리스마적이라고 평가했다.<br>(나) 산업 전체의 경기 호황으로 매출이 급증했는데도 언론과 직원들은 외부 환경보다 신임 CEO의 비범한 리더십 덕분이라고 열광했다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-27-prompt"><label><input type="radio" name="m911-27" value="1"><span>① (가)는 카리스마가 리더 내부의 고정된 실체라기보다 청중이 행동과 맥락을 보고 주관적으로 부여하는 귀인(attribution)임을 보여준다</span></label><label><input type="radio" name="m911-27" value="2"><span>② McGuire 등(2025)에 따르면 (가)와 같은 웅장한 물리적 공간의 카리스마 귀인 효과는 이미 카리스마로 널리 유명한 리더일수록 더욱 강하게 나타난다</span></label><label><input type="radio" name="m911-27" value="3"><span>③ (나)는 복잡한 조직의 성패를 외부 환경보다 리더에게 과도하게 귀인하는 ‘리더십의 로맨스(Romance of Leadership)’ 현상이다</span></label><label><input type="radio" name="m911-27" value="4"><span>④ Meindl 등(1985, 1987)에 따르면 언론이나 연구에서 리더십에 대한 관심과 귀인이 급증하는 시기는 기업·경제가 아주 좋거나 아주 나쁠 때다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>McGuire 등(2025) 발표자 노트 핵심: 웅장하고 경외감을 주는 환경이 카리스마 귀인을 높이는 효과는 ‘아직 카리스마로 잘 알려지지 않은 리더’에게서 나타나며, 이미 카리스마로 유명한 리더에게는 약화·소멸했다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-18">10장 PPT 18~19쪽</a></p></div></details></section>
+<section class="question" id="m911-28" data-key="2">
+<p class="question-no">28번 · 10장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-28-prompt">한 기업에서 세 직원의 팔로워십 행동이 다음과 같이 나타났다.<br>(가) 정 과장: 원래 모범적이었으나 부당한 대우 이후 냉소적으로 변해, 회사 문제점을 날카롭게 보면서도 회의에서 침묵하고 최소 업무만 한다.<br>(나) 윤 대리: 열정적으로 열심히 참여하지만 팀장 판단에 지나치게 의존해 잘못된 지시에도 이의 없이 무조건 복종한다.<br>(다) 한 사원: 위험을 회피하고 성과가 확실한 일만 골라 맡으며, 자기 의견을 드러내지 않고 현상 유지를 선호한다.<br>Kelley(1992)의 5가지 팔로워 유형을 순서대로 바르게 짝지은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-28-prompt"><label><input type="radio" name="m911-28" value="1"><span>① 수동형(Sheep) — 모범형(Star) — 소외형(Alienated)</span></label><label><input type="radio" name="m911-28" value="2"><span>② 소외형(Alienated) — 순응형(Conformist) — 실용적 생존형(Pragmatic survivor)</span></label><label><input type="radio" name="m911-28" value="3"><span>③ 실용적 생존형(Pragmatic survivor) — 순응형(Conformist) — 수동형(Sheep)</span></label><label><input type="radio" name="m911-28" value="4"><span>④ 소외형(Alienated) — 실용적 생존형(Pragmatic survivor) — 순응형(Conformist)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Kelley의 두 축(독립적·비판적 사고 × 적극적/수동적 참여): 독립·비판 높음 + 수동적 = 소외형(Alienated), 의존적 + 적극적 = 순응형(Conformist/Yes-people), 둘 다 중간·위험회피 = 실용적 생존형(Pragmatic survivor).</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-22">10장 PPT 21~22쪽</a></p></div></details></section>
+<section class="question" id="m911-29" data-key="1">
+<p class="question-no">29번 · 10장 · 연구/개념 · O/X</p>
+<h3 id="m911-29-prompt">Uhl-Bien 등(2026)의 현대 팔로워십 관점에서 팔로워는 리더십 과정을 공동 형성(co-produce)하는 능동적 행위자이며, 효과적인 팔로워십에는 리더에 대한 지지뿐 아니라 맥락에 따른 건설적 이의제기(constructive challenge)도 포함된다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-29-prompt"><label><input type="radio" name="m911-29" value="1"><span>O (맞다)</span></label><label><input type="radio" name="m911-29" value="2"><span>X (틀리다)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　O (맞다)</p>
+<p>현대 팔로워십은 고정된 유형 분류(Kelley)를 넘어 팔로워가 도전(challenge)·피드백·지지·저항·의미형성을 통해 리더십을 공동 형성(co-produce)하고 정당성을 부여·철회한다고 본다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-23">10장 PPT 23쪽</a></p></div></details></section>
+<section class="question" id="m911-30">
+<p class="question-no">30번 · 10장 · 단답(영어)</p>
+<h3 id="m911-30-prompt">Meindl 등(1985, 1987)이 제안한 개념으로, 사람들이 복잡한 조직의 성공과 실패를 외부 환경 요인이 아니라 리더의 공과 책임으로 과도하게 귀인하는 경향(일종의 기본적 귀인 오류)을 무엇이라고 부르는가? (PPT 영문 용어로 쓰시오)</h3>
+<label class="write-answer">답안 작성<textarea rows="2" placeholder="예: ______ of ______"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　Romance of Leadership (리더십의 로맨스)</p>
+<p>리더십의 로맨스(Romance of Leadership)는 동일한 조직 성과라도 외부 요인이 아닌 리더십에 귀인할 때 성과를 더 극단적으로 평가하는 현상을 설명한다.</p>
+<p class="quiz-sources"><a href="10%EC%9E%A5.html#slide-19">10장 PPT 19쪽</a></p></div></details></section>
+<h3 class="mock-group-title" id="part-11">11장 · 리더십 III: Dark Triad · 학대적 감독 · 독성 삼각형 · GLOBE · 성차 · 대나무 천장 (31~45번, 총 15문항)</h3>
+<section class="question" id="m911-31" data-key="1">
+<p class="question-no">31번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-31-prompt">한 제조기업의 박 팀장은 지난 5년간 조직의 핵심 규범을 성실히 따르고 여러 차례 성공적인 의사결정으로 높은 실적을 내며 구성원들의 깊은 신뢰와 평판을 쌓았다. 그 덕분에 이번에 기존 사내 관행을 완전히 벗어나는 파격적인 업무 방식 개편을 제안했을 때도 팀원들이 반발 없이 수용했다. 이처럼 과거의 순응과 기여로 쌓아 둔 평판 덕분에 이후 비관행적 혁신이 허용되는 메커니즘을 설명하는 개념은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-31-prompt"><label><input type="radio" name="m911-31" value="1"><span>① 특이성 신용(Idiosyncrasy credits, Hollander, 1958)</span></label><label><input type="radio" name="m911-31" value="2"><span>② 관리자 탈선(Managerial derailment)</span></label><label><input type="radio" name="m911-31" value="3"><span>③ 독성 삼각형(Toxic triangle)</span></label><label><input type="radio" name="m911-31" value="4"><span>④ 대나무 천장(Bamboo ceiling)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　①</p>
+<p>PPT 2쪽 발표자 노트 핵심: Hollander(1958)의 특이성 신용(Idiosyncrasy credits)은 집단 규범에 순응·기여하며 쌓은 긍정적 평판(credit) 덕분에 나중에 리더가 관행을 벗어나는 혁신적·비관행적 결정을 내려도 구성원에게 수용되는 메커니즘이다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-2">11장 PPT 2쪽</a></p></div></details></section>
+<section class="question" id="m911-32" data-key="3">
+<p class="question-no">32번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-32-prompt">한 본부장은 자신의 이익을 위해 타인을 전략적으로 조종·이용하는 마키아벨리즘 성향이 매우 높다. 그럼에도 대인관계에서 상황을 예리하게 읽고 자신을 매력적으로 연출하는 정치적 기술(Political Skill)이 뛰어나, 상사로부터는 오히려 “변혁적이고 효과적인 리더”로 호평을 받고 있다. Dark Triad 연구에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-32-prompt"><label><input type="radio" name="m911-32" value="1"><span>① Dark Triad의 세 요소는 자기애(Narcissism), 마키아벨리즘(Machiavellianism), 사이코패시(Psychopathy)다</span></label><label><input type="radio" name="m911-32" value="2"><span>② Genau 등(2022)에 따르면 높은 마키아벨리즘이 높은 정치적 기술과 결합하면 변혁적 리더십을 능숙히 연출해 효과적 리더로 평가받을 수 있다</span></label><label><input type="radio" name="m911-32" value="3"><span>③ Dark Triad는 정신의학의 임상 진단명(clinical diagnosis)이므로 일반 직장인을 대상으로 연속적 성격 특성으로 측정할 수 없다</span></label><label><input type="radio" name="m911-32" value="4"><span>④ 세 특성 중 과대감·특권의식은 자기애, 충동성과 잘못에 대한 가책 부재(remorselessness)는 사이코패시의 핵심 특징이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Dark Triad는 정신병리 임상 진단명(clinical diagnosis)이 아니라 일반인에게도 연속적으로 나타나는 성격 특성이다. 또한 Genau 등(2022)에서 마키아벨리즘의 평가는 정치적 기술(Political Skill)에 의해 조절된다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-3">11장 PPT 3쪽</a></p></div></details></section>
+<section class="question" id="m911-33" data-key="3">
+<p class="question-no">33번 · 11장 · 영문 척도/개념 · 4지선다</p>
+<h3 id="m911-33-prompt">Tepper(2000)의 학대적 감독(Abusive Supervision; 측정 문항 예: “puts me down in front of others”, “tells me my thoughts or feelings are stupid”)에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-33-prompt"><label><input type="radio" name="m911-33" value="1"><span>① 상사의 적대적인 언어적·비언어적 행동에 대한 부하직원의 주관적 지각(subordinates’ perceptions)으로 정의된다</span></label><label><input type="radio" name="m911-33" value="2"><span>② 일회성 감정 폭발이 아니라 지속적으로(sustained) 나타나는 적대적 행동을 가리킨다</span></label><label><input type="radio" name="m911-33" value="3"><span>③ 신체적 폭력이나 물리적 접촉을 포함하는 개념이며, 주로 상사의 자기보고(self-report)로 측정한다</span></label><label><input type="radio" name="m911-33" value="4"><span>④ 공개적으로 망신을 주거나 책임을 전가하는 등 일종의 사회적 훼손(social undermining)에 해당한다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Tepper(2000)의 학대적 감독 3대 핵심 단서: ① 신체적 접촉 제외(excluding physical contact), ② 지속적(sustained) 언어·비언어적 적대 행동, ③ 상사가 아니라 부하직원의 주관적 인식(perceptions)으로 측정!</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-4">11장 PPT 4쪽</a></p></div></details></section>
+<section class="question" id="m911-34" data-key="4">
+<p class="question-no">34번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-34-prompt">초고속 승진을 거듭하며 차세대 경영자로 주목받던 김 상무는 임원이 된 뒤에도 팀원들에게 업무를 위임하지 못하고 모든 세부 사항을 과잉 통제(overcontrol)했다. 또한 동료·부하에게 오만하고 둔감하게 굴어 신뢰를 잃고, 새 대표이사의 스타일에 적응하지 못해 결국 핵심 보직에서 탈락했다. McCall &amp; Lombardo(1983)의 관리자 탈선(Managerial Derailment) 연구에 비추어 틀린 설명은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-34-prompt"><label><input type="radio" name="m911-34" value="1"><span>① 관리자 탈선은 유망하던 관리자가 승진·경력 과정에서 실패하거나 궤도를 이탈하는 현상이다</span></label><label><input type="radio" name="m911-34" value="2"><span>② 대인관계 실패(둔감·오만·신뢰 배신), 과잉 통제(미위임), 전략·인력 배치 실패, 새 상사 적응 실패 등이 주요 치명적 결함(Fatal Flaws)에 해당한다</span></label><label><input type="radio" name="m911-34" value="3"><span>③ Bentz(1967, 1985)의 Sears Roebuck 30년 종단 연구가 시초가 되어 이후 McCall &amp; Lombardo(1983)가 10가지 치명적 결함으로 정리했다</span></label><label><input type="radio" name="m911-34" value="4"><span>④ 관리자 탈선은 처음부터 업무 성과가 낮아 승진하지 못한 초급 사원에게 주로 나타나며, 과거에 성공했던 유망 관리자에서는 거의 발생하지 않는다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>관리자 탈선은 애초에 무능했던 사람이 아니라 ‘과거 성공으로 승진했던 유망 관리자’가 대인 문제, 미위임(과잉통제), 전략 부재, 적응 실패 등 10대 결함으로 경력 궤도에서 이탈하는 현상이다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-5">11장 PPT 5쪽</a></p></div></details></section>
+<section class="question" id="m911-35" data-key="3">
+<p class="question-no">35번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-35-prompt">한 회사의 폭군적 사업부장이 수년간 갑질과 무리한 지시를 반복했는데도 조직의 제동이 걸리지 않았다. 강한 위계와 침묵 분위기, 약한 견제 장치 속에서 부하들마저 보복을 두려워하거나 승진에 편승해 동조했기 때문이다. 파괴적 리더십 연구(Padilla et al., 2007; Mackey et al., 2021)에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-35-prompt"><label><input type="radio" name="m911-35" value="1"><span>① Padilla 등(2007)의 독성 삼각형(Toxic Triangle)은 파괴적 리더, 취약·동조 팔로워, 허용적 환경의 세 요소가 결합할 때 파괴적 리더십이 발생·지속된다고 본다</span></label><label><input type="radio" name="m911-35" value="2"><span>② 위기·불확실성, 강한 위계, 침묵 분위기, 약한 책임성, 극단적 성과 압박은 허용적 환경(conducive environments)의 대표 조건이다</span></label><label><input type="radio" name="m911-35" value="3"><span>③ Mackey 등(2021)의 메타분석에서 파괴적 리더십은 LMX(−.52)·리더 신뢰(−.51)·소진(+.46)보다 과업 수행(Task performance)과 가장 강한 상관을 보였다</span></label><label><input type="radio" name="m911-35" value="4"><span>④ 파괴적 리더십은 학대적·독재적·착취적·자기애적·폭군적 리더십 등 부하나 조직에 해를 끼치는 영향력 행사를 포괄한다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Mackey 등(2021) 메타분석에서 파괴적 리더십은 LMX(−.52), 리더 신뢰(−.51), 소진(+.46), CWB(+.43), 직무만족(−.41), 이직의도(+.40)와 매우 강하게 관련되었으며, 과업 수행(−.23)과 OCB(−.24)의 상관 크기는 상대적으로 훨씬 작았다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-6">11장 PPT 6쪽</a></p></div></details></section>
+<section class="question" id="m911-36" data-key="2">
+<p class="question-no">36번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-36-prompt">GLOBE 프로젝트의 9개 문화 차원 중 다음 (가)와 (나)에 해당하는 차원을 순서대로 바르게 짝지은 것은?<br>(가) 조직과 사회의 공식 제도·관행이 자원의 집단적 분배와 집단 행동을 장려하고 보상하는 정도<br>(나) 개인이 자신의 가족이나 소속 조직에 대해 자부심·충성심·응집력을 표현하는 정도</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-36-prompt"><label><input type="radio" name="m911-36" value="1"><span>① 내집단 집단주의(In-Group Collectivism) — 제도적 집단주의(Institutional Collectivism)</span></label><label><input type="radio" name="m911-36" value="2"><span>② 제도적 집단주의(Institutional Collectivism) — 내집단 집단주의(In-Group Collectivism)</span></label><label><input type="radio" name="m911-36" value="3"><span>③ 인간 지향성(Humane Orientation) — 성과 지향성(Performance Orientation)</span></label><label><input type="radio" name="m911-36" value="4"><span>④ 불확실성 회피(Uncertainty Avoidance) — 권력 거리(Power Distance)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>GLOBE는 집단주의를 두 차원으로 구분한다: 제도·관행 차원의 자원 집단 분배 및 집단 행동 장려 = 제도적 집단주의(Institutional Collectivism), 가족·소속 조직에 대한 자부심·충성·응집력 = 내집단 집단주의(In-Group Collectivism). 또한 9차원 모두 현재 관행(As-is)과 바람직한 가치(Should-be)를 각각 측정했다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-7">11장 PPT 7쪽</a></p></div></details></section>
+<section class="question" id="m911-37" data-key="4">
+<p class="question-no">37번 · 11장 · 성질이 다른 하나 · 4지선다</p>
+<h3 id="m911-37-prompt">다음 중 GLOBE 프로젝트의 ‘6개 문화적으로 지지되는 리더십 차원(CLT)’이 아니라 ‘9개 문화 차원(Cultural Dimensions)’에 해당하는 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-37-prompt"><label><input type="radio" name="m911-37" value="1"><span>① 카리스마/가치 기반(Charismatic/Value-Based)</span></label><label><input type="radio" name="m911-37" value="2"><span>② 자기보호적(Self-Protective)</span></label><label><input type="radio" name="m911-37" value="3"><span>③ 자율적(Autonomous)</span></label><label><input type="radio" name="m911-37" value="4"><span>④ 불확실성 회피(Uncertainty Avoidance)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>6개 CLT 리더십 차원은 카리스마/가치 기반, 팀 지향, 참여적, 인간 지향, 자율적, 자기보호적이다. 불확실성 회피(Uncertainty Avoidance)는 9개 문화 차원 중 하나다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-9">11장 PPT 7·9쪽</a></p></div></details></section>
+<section class="question" id="m911-38" data-key="3">
+<p class="question-no">38번 · 11장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-38-prompt">비교문화적 리더십 연구(GLOBE; Den Hartog &amp; De Hoogh, 2024)에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-38-prompt"><label><input type="radio" name="m911-38" value="1"><span>① GLOBE 연구에서 결단력·선견지명은 보편적으로 바람직한 특성, 화를 잘 냄·냉정함은 보편적으로 바람직하지 않은 특성, 야심·엘리트 의식은 문화에 따라 갈리는 특성으로 나타났다</span></label><label><input type="radio" name="m911-38" value="2"><span>② 자기보호적(Self-Protective) 리더십의 하위 차원에는 자기중심적, 지위의식, 갈등유발, 체면유지(face saver), 절차/관료적이 포함된다</span></label><label><input type="radio" name="m911-38" value="3"><span>③ 한 국가 내부는 동질적인 단일 문화를 이루므로 세대·지역·조직문화 차이는 미미하며, 효과적 팔로워십의 기준 역시 문화와 무관하게 보편적이다</span></label><label><input type="radio" name="m911-38" value="4"><span>④ 한국은 GLOBE 10개 문화 군집 중 유교 아시아(Confucian Asia) 군집에 속하며, 아시아·사하라 이남 아프리카는 인간 지향·자기보호적 리더십을 상대적으로 높게 평가하는 경향이 있다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>PPT 8·11쪽 핵심 주의: 국가를 동질적 단일 문화로 취급해서는 안 되며 국가 내부에서도 세대·지역·직업·조직문화 차이가 매우 크다. 또한 Den Hartog & De Hoogh(2024)에 따르면 문화는 리더 원형뿐 아니라 ‘효과적 팔로워십의 기준’도 다르게 규정한다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-11">11장 PPT 8~11쪽</a></p></div></details></section>
+<section class="question" id="m911-39" data-key="2">
+<p class="question-no">39번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-39-prompt">한 대기업 임원 인사위원회에서 한 위원이 “우리 회사에서 여성이 본부장에 오르려면 남성보다 훨씬 높은 장벽과 까다로운 검증 기준을 통과해야 하므로, 실제로 본부장에 선발된 여성 리더들이 평균적으로 더 뛰어날 수 있다”고 주장했다. Eagly 등(1995)이 정리한 리더 효과성 성차에 대한 세 관점 중 이 주장에 해당하는 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-39-prompt"><label><input type="radio" name="m911-39" value="1"><span>① 구조적 관점(Structural perspective)</span></label><label><input type="radio" name="m911-39" value="2"><span>② 차별적 선발 관점(Differential selection)</span></label><label><input type="radio" name="m911-39" value="3"><span>③ 사회 역할 이론(Social-role theory)</span></label><label><input type="radio" name="m911-39" value="4"><span>④ 진화심리학적 관점(Evolutionary perspective)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Eagly 등(1995) 3관점: ① 구조적 관점(공식 역할 기대가 성별 기대보다 중요 → 남녀 차이 없음), ② 차별적 선발 관점(더 높은 장벽을 통과해 선발된 여성 리더가 오히려 더 뛰어날 수 있음), ③ 사회 역할 이론(전통적 성 역할 고정관념이 여성 리더에게 불리하게 작용).</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-12">11장 PPT 12쪽</a></p></div></details></section>
+<section class="question" id="m911-40" data-key="1">
+<p class="question-no">40번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-40-prompt">대기업의 여성 팀장 박 부장은 회의에서 단호하고 주도적(agentic)으로 지시하자 “너무 공격적이고 차갑다”며 호감도가 떨어졌고, 반대로 따뜻하고 배려하는(communal) 스타일을 보이자 “리더답지 못하고 추진력이 약하다”며 역량 신뢰도가 낮아졌다. 이 사례에 대한 설명으로 가장 옳은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-40-prompt"><label><input type="radio" name="m911-40" value="1"><span>① 여성 고정관념(communal)과 리더 고정관념(agentic)의 충돌에서 비롯되는 ‘이중 구속(Double Bind)’ 현상이다</span></label><label><input type="radio" name="m911-40" value="2"><span>② Eagly 등(1992)에 따르면 여성 리더는 민주적·대인관계 스타일을 보일 때 가장 큰 평가 불이익을 받았고, 전제적·지시적 스타일일 때 가장 높은 호의적 평가를 받았다</span></label><label><input type="radio" name="m911-40" value="3"><span>③ Eagly 등(1995)에 따르면 여성 리더는 어떤 조직 역할에서나 남성보다 일관되게 덜 효과적이었다</span></label><label><input type="radio" name="m911-40" value="4"><span>④ 이 사례는 리더의 공식 직위가 부족해 발생하는 특이성 신용 결여 현상이다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　①</p>
+<p>여성 고정관념(communal)과 리더 고정관념(agentic)이 충돌해 어느 쪽으로 행동해도 불이익을 받는 것이 이중 구속(Double Bind)이다. Eagly 등(1992)은 여성이 특히 남성적(전제적·지시적) 스타일을 보일 때 불이익이 컸으며(민주적·대인 스타일은 동등 평가), Eagly 등(1995)은 전체적으로 남녀가 동등하게 효과적이되 역할의 성별 정의와 일치할 때 우위가 나타남을 보였다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-13">11장 PPT 13쪽</a></p></div></details></section>
+<section class="question" id="m911-41" data-key="4">
+<p class="question-no">41번 · 11장 · 연구/개념 · 4지선다</p>
+<h3 id="m911-41-prompt">성 우위 논쟁(Feminine Advantage) 및 실제 리더십 스타일 성차에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-41-prompt"><label><input type="radio" name="m911-41" value="1"><span>① Loden은 여성의 수평적·협동적 리더십과 남성의 위계적·경쟁적 리더십을 대비했다</span></label><label><input type="radio" name="m911-41" value="2"><span>② Rosener는 참여·권한 공유 중심의 여성 스타일을 Beta 스타일, 명령-통제 중심의 남성 스타일을 Alpha 스타일로 구분했다</span></label><label><input type="radio" name="m911-41" value="3"><span>③ Gilligan은 여성을 인간 복지·책임 중심의 배려 지향성(caring orientation), 남성을 법·규칙 중심의 정의 지향성(justice orientation)과 연결했다</span></label><label><input type="radio" name="m911-41" value="4"><span>④ Eagly 등(2003)의 메타분석 결과, 실제 남녀 리더십 스타일 차이는 매우 컸으며 특히 남성이 여성보다 변혁적 리더십의 ‘개인화된 배려’에서 압도적으로 높았다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>Eagly 등(2003)에 따르면 실제 남녀 리더십 스타일의 차이는 크지 않고 사소하며(고정관념이 과장), 다만 여성이 남성보다 약간 더 변혁적이었고 특히 ‘개인화된 배려(individualized consideration)’에서 약간 높았다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-15">11장 PPT 14~15쪽</a></p></div></details></section>
+<section class="question" id="m911-42" data-key="4">
+<p class="question-no">42번 · 11장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m911-42-prompt">수년간 연속 적자와 주가 급락으로 실패 위험이 극도로 높아진 한 상장기업 이사회가 위기 국면에서 사상 처음으로 여성 CEO를 선임했다. Ryan &amp; Haslam(2004)의 연구에 비추어 이 현상에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-42-prompt"><label><input type="radio" name="m911-42" value="1"><span>① 조직이 위기·침체로 실패 위험이 높은 시기에 오히려 여성이 리더로 선임될 가능성이 높아지는 ‘유리 절벽(Glass Cliff)’ 현상이다</span></label><label><input type="radio" name="m911-42" value="2"><span>② 실패 시 희생양(scapegoat)으로 삼기 쉽거나, 위기 시 여성의 배려·관계관리 능력이 적합하다는 인식이 원인으로 거론된다</span></label><label><input type="radio" name="m911-42" value="3"><span>③ 여성·소수집단은 고위직 기회가 드물어 위험이 큰 자리라도 수락할 가능성이 높다는 점도 하나의 배경이 된다</span></label><label><input type="radio" name="m911-42" value="4"><span>④ 이는 조직이 안정적 호황기일 때 여성에게 더 안전한 승진 경로를 보장해 주는 ‘유리 천장(Glass Ceiling)’의 전형적 사례다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④</p>
+<p>유리 천장(Glass Ceiling)은 보이지 않는 장벽으로 고위 리더직 승진 자체가 가로막히는 현상이고, 유리 절벽(Glass Cliff, Ryan & Haslam, 2004)은 위기·고위험 시기에 오히려 여성이 리더로 선임될 가능성이 높아지는 현상이다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-15">11장 PPT 15쪽</a></p></div></details></section>
+<section class="question" id="m911-43" data-key="2">
+<p class="question-no">43번 · 11장 · 연구 결과 · 4지선다</p>
+<h3 id="m911-43-prompt">대나무 천장(Bamboo Ceiling) 연구(Lu et al., 2020; Lu, 2023; Lu et al., 2026)에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-43-prompt"><label><input type="radio" name="m911-43" value="1"><span>① 미국에서 아시아인은 학업·소득·고용률에서 유능하다고 평가받지만 CEO·임원·학생회장 등 리더 지위에서는 과소대표된다</span></label><label><input type="radio" name="m911-43" value="2"><span>② 대나무 천장은 한국·중국·일본 등 동아시아인뿐 아니라 인도·파키스탄 등 남아시아인에게서도 똑같이 강하게 나타난다</span></label><label><input type="radio" name="m911-43" value="3"><span>③ 주요 원인으로 낮은 언어적 주장성(assertiveness), 동종 선호(homophily), ‘창의성 부족’ 고정관념(Lu, 2023)이 밝혀졌다</span></label><label><input type="radio" name="m911-43" value="4"><span>④ 영국 FTSE 및 UK Biobank 분석(Lu et al., 2026)에서는 중국계와 인도계/백인 간 리더 진출 격차를 위험 감수 성향(risk tolerance)이 부분 매개했고, 이 효과는 남성에게서 더 뚜렷했다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　②</p>
+<p>Lu 등(2020)의 가장 핵심적인 발견 중 하나는 대나무 천장이 인도·파키스탄 등 남아시아인에게는 나타나지 않고, 한국·중국·일본 등 ‘동아시아인’에게서 주로 나타난다는 점이다!</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-16">11장 PPT 16쪽</a></p></div></details></section>
+<section class="question" id="m911-44" data-key="3">
+<p class="question-no">44번 · 11장 · 가상 기업 사례/실험 · 4지선다</p>
+<h3 id="m911-44-prompt">한 미국 Fortune 100 기업이 직원 471명을 무작위 배정해 9주간 토론 훈련(debate training)을 실시한 결과, 18개월 후 훈련 집단의 리더 지위 승진(leadership emergence)이 통제집단보다 유의하게 높았다. Lu 등(2025, JAP)의 이 현장실험 결과에 대한 설명으로 가장 옳은 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m911-44-prompt"><label><input type="radio" name="m911-44" value="1"><span>① 토론 훈련이 리더 승진으로 이어진 핵심 매개변인은 공격성(aggressiveness)의 증가였다</span></label><label><input type="radio" name="m911-44" value="2"><span>② 훈련 효과는 오직 동아시아계 남성 직원에게만 나타났고 여성이나 비아시아계 직원에게는 효과가 없었다</span></label><label><input type="radio" name="m911-44" value="3"><span>③ 훈련 효과는 타인을 존중하면서 자기 생각을 직접 표현하는 자기주장성(assertiveness) 증가가 매개했으며, 성별·인종·미국 출생 여부와 무관하게 동일하게 나타났다</span></label><label><input type="radio" name="m911-44" value="4"><span>④ 토론 훈련은 단기 발표 자신감만 높였을 뿐 실제 18개월 뒤의 리더 지위 승진에는 유의한 영향을 주지 못했다</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③</p>
+<p>Lu 등(2025) 현장실험의 2대 시험 함정: ① 매개변인은 공격성(aggressiveness)이 아니라 자기주장성(assertiveness)이다! ② 효과는 동아시아인에게만 한정되지 않고 성별·인종·출생지 무관하게 보편적으로 나타났다!</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-17">11장 PPT 17쪽</a></p></div></details></section>
+<section class="question" id="m911-45">
+<p class="question-no">45번 · 11장 · 단답(한국어/영어)</p>
+<h3 id="m911-45-prompt">Padilla, Hogan, &amp; Kaiser(2007)의 독성 삼각형(Toxic Triangle) 모형에서 파괴적 리더십이 발생·지속되기 위해 결합하는 세 요소는 ① 파괴적 리더(Destructive leaders), ② 취약·동조하는 팔로워(Susceptible followers), 그리고 위기·강한 위계·침묵 분위기·약한 책임성 등을 뜻하는 ③ 무엇인가?</h3>
+<label class="write-answer">답안 작성<textarea rows="2" placeholder="예: 한국어 또는 영어 용어 입력"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　허용적 환경 (Conducive environments)</p>
+<p>독성 삼각형(Toxic Triangle) 3요소는 ① 파괴적 리더(Destructive leaders), ② 취약·동조하는 팔로워(Susceptible followers), ③ 허용적 환경(Conducive environments)이다.</p>
+<p class="quiz-sources"><a href="11%EC%9E%A5.html#slide-6">11장 PPT 6쪽</a></p></div></details></section>
+</section>
+<div class="chapter-nav" style="margin-top:28px" aria-label="단원 이동"><a href="../%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90.html">← 전체 목차</a><a href="%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC_6-8%EC%9E%A5.html">6~8장 모의고사</a><a href="09%EC%9E%A5.html">9장 복습</a><a href="10%EC%9E%A5.html">10장 복습</a><a href="11%EC%9E%A5.html">11장 복습</a></div>
+</main>
+<script>
+document.querySelectorAll('.question[data-key]').forEach(question => {
+  const solution = question.querySelector('.solution');
+  const output = question.querySelector('.verdict');
+  function showResult() {
+    const selected = question.querySelector('input:checked');
+    output.textContent = solution.open && selected
+      ? (selected.value === question.dataset.key ? '내 선택 · 정답' : '내 선택 · 오답') : '';
+  }
+  solution.addEventListener('toggle', showResult);
+  question.addEventListener('change', showResult);
+});
+</script>
+
+<script id="q-manager-script">
+(() => {
+  const questions = Array.from(document.querySelectorAll('.question'));
+  if (!questions.length) return;
+  const storageKey = 'orgpsych_qstate_' + (document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop()));
+  let state = { hidden: [], del: [], retry: [], showHidden: false, onlyRetry: false };
+  const validIds = new Set(questions.map((q, idx) => q.id || ('q-auto-' + (idx + 1))));
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (saved) {
+      const keepValid = arr => (arr || []).filter(id => validIds.has(id));
+      state = {
+        hidden: keepValid(saved.hidden),
+        del: keepValid(saved.del),
+        retry: keepValid(saved.retry),
+        showHidden: false,
+        onlyRetry: false
+      };
+    }
+  } catch (e) {}
+
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({
+        hidden: state.hidden,
+        del: state.del,
+        retry: state.retry
+      }));
+    } catch (e) {}
+  }
+
+  function removeFrom(arr, id) {
+    const i = arr.indexOf(id);
+    if (i !== -1) arr.splice(i, 1);
+  }
+
+  // Insert toolbar at top of first .practice section
+  const firstPractice = document.querySelector('.practice');
+  const toolbar = document.createElement('div');
+  toolbar.className = 'q-toolbar';
+  toolbar.innerHTML = `
+    <span class="q-stat" id="qm-stat"></span>
+    <button type="button" id="qm-only-retry">🔁 다시 풀 문제만 보기 (0)</button>
+    <button type="button" id="qm-clear-answers">🔄 답안 초기화</button>
+    <button type="button" id="qm-toggle-hidden">숨긴 문제 보기</button>
+    <button type="button" id="qm-copy-del">삭제 ID 복사</button>
+    <button type="button" id="qm-reset">숨김 복구</button>
+    <span class="q-toast" id="qm-toast" role="status"></span>
+  `;
+  if (firstPractice) firstPractice.insertBefore(toolbar, firstPractice.firstChild);
+
+  const statEl = toolbar.querySelector('#qm-stat');
+  const onlyRetryBtn = toolbar.querySelector('#qm-only-retry');
+  const clearAnsBtn = toolbar.querySelector('#qm-clear-answers');
+  const toggleBtn = toolbar.querySelector('#qm-toggle-hidden');
+  const copyDelBtn = toolbar.querySelector('#qm-copy-del');
+  const resetBtn = toolbar.querySelector('#qm-reset');
+  const toastEl = toolbar.querySelector('#qm-toast');
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(() => { toastEl.textContent = ''; }, 3000);
+  }
+
+  // Add per-question action buttons
+  questions.forEach((q, idx) => {
+    const qid = q.id || ('q-auto-' + (idx + 1));
+    q.id = qid;
+    const bar = document.createElement('div');
+    bar.className = 'q-actions';
+    bar.innerHTML = `
+      <button type="button" class="btn-retry">🔁 다시 풀기 체크</button>
+      <button type="button" class="btn-hide">✓ 다 풀음 · 숨기기</button>
+      <button type="button" class="btn-del">🗑 영구 삭제 체크</button>
+    `;
+    const btnRetry = bar.querySelector('.btn-retry');
+    const btnHide = bar.querySelector('.btn-hide');
+    const btnDel = bar.querySelector('.btn-del');
+
+    btnRetry.addEventListener('click', () => {
+      const i = state.retry.indexOf(qid);
+      if (i === -1) {
+        state.retry.push(qid);
+        removeFrom(state.hidden, qid);
+        removeFrom(state.del, qid);
+      } else {
+        state.retry.splice(i, 1);
+      }
+      save(); render();
+    });
+
+    btnHide.addEventListener('click', () => {
+      const i = state.hidden.indexOf(qid);
+      if (i === -1) {
+        state.hidden.push(qid);
+        if (state.retry.includes(qid)) {
+          removeFrom(state.retry, qid);
+          toast('완료 숨김 처리 (다시 풀기 해제)');
+        }
+      } else {
+        state.hidden.splice(i, 1);
+      }
+      save(); render();
+    });
+
+    btnDel.addEventListener('click', () => {
+      const i = state.del.indexOf(qid);
+      if (i === -1) {
+        state.del.push(qid);
+        if (!state.hidden.includes(qid)) state.hidden.push(qid);
+        removeFrom(state.retry, qid);
+      } else {
+        state.del.splice(i, 1);
+      }
+      save(); render();
+    });
+
+    q.appendChild(bar);
+  });
+
+  function render() {
+    let remainingCount = 0;
+    let shownCount = 0;
+    questions.forEach(q => {
+      const qid = q.id;
+      const isHidden = state.hidden.includes(qid);
+      const isDel = state.del.includes(qid);
+      const isRetry = state.retry.includes(qid);
+      if (!isHidden) remainingCount++;
+
+      let shouldHide = false;
+      if (state.onlyRetry) {
+        shouldHide = !isRetry;
+      } else {
+        shouldHide = isHidden && !state.showHidden;
+      }
+      if (!shouldHide) shownCount++;
+
+      q.classList.toggle('q-hidden', shouldHide);
+      q.classList.toggle('q-dimmed', !state.onlyRetry && isHidden && state.showHidden);
+      q.classList.toggle('q-marked-del', isDel);
+      q.classList.toggle('q-marked-retry', isRetry);
+
+      const btnRetry = q.querySelector('.btn-retry');
+      const btnHide = q.querySelector('.btn-hide');
+      const btnDel = q.querySelector('.btn-del');
+      btnRetry.classList.toggle('is-retry', isRetry);
+      btnRetry.textContent = isRetry ? '🔁 다시 풀기 체크됨 (취소)' : '🔁 다시 풀기 체크';
+      btnHide.classList.toggle('is-done', isHidden);
+      btnHide.textContent = isHidden ? '↩ 숨김 해제' : '✓ 다 풀음 · 숨기기';
+      btnDel.classList.toggle('is-del', isDel);
+      btnDel.textContent = isDel ? '🗑 삭제 체크됨 (취소)' : '🗑 영구 삭제 체크';
+    });
+
+    statEl.textContent = state.onlyRetry
+      ? `다시 풀 문제 ${shownCount}개 표시 중 · 전체 남은 ${remainingCount} / ${questions.length}`
+      : `남은 ${remainingCount} / ${questions.length} · 다시풀기 ${state.retry.length} · 숨김 ${state.hidden.length} · 삭제 ${state.del.length}`;
+
+    onlyRetryBtn.classList.toggle('retry-active', state.onlyRetry);
+    onlyRetryBtn.textContent = state.onlyRetry
+      ? `전체 문제 보기 (다시풀기 ${state.retry.length})`
+      : `🔁 다시 풀 문제만 보기 (${state.retry.length})`;
+
+    toggleBtn.classList.toggle('active', !state.onlyRetry && state.showHidden);
+    toggleBtn.textContent = (!state.onlyRetry && state.showHidden)
+      ? '남은 문제만 보기'
+      : `숨긴 문제 보기 (${state.hidden.length})`;
+  }
+
+  function copyList(ids, label) {
+    if (!ids.length) { toast(`${label}가 없습니다.`); return; }
+    const page = document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop());
+    const text = `[${page} 삭제 요청] ` + ids.join(', ');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast(`복사됨! 채팅에 붙여넣으세요 (${ids.length}개)`))
+        .catch(() => prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text));
+    } else {
+      prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text);
+    }
+  }
+
+  onlyRetryBtn.addEventListener('click', () => {
+    if (!state.onlyRetry && !state.retry.length) {
+      toast('다시 풀기로 체크한 문제가 아직 없습니다.');
+      return;
+    }
+    state.onlyRetry = !state.onlyRetry;
+    render();
+  });
+
+  clearAnsBtn.addEventListener('click', () => {
+    let cleared = 0;
+    questions.forEach(q => {
+      if (q.classList.contains('q-hidden')) return;
+      q.querySelectorAll('input[type="radio"]:checked, input[type="checkbox"]:checked').forEach(el => { el.checked = false; });
+      q.querySelectorAll('textarea').forEach(el => { el.value = ''; });
+      q.querySelectorAll('.verdict').forEach(el => { el.textContent = ''; });
+      q.querySelectorAll('details.solution').forEach(d => { d.open = false; });
+      cleared++;
+    });
+    toast(`표시된 ${cleared}문항의 선택·해설을 초기화했습니다.`);
+  });
+
+  toggleBtn.addEventListener('click', () => {
+    state.onlyRetry = false;
+    state.showHidden = !state.showHidden;
+    render();
+  });
+  copyDelBtn.addEventListener('click', () => copyList(state.del, '삭제 체크한 문제'));
+  resetBtn.addEventListener('click', () => {
+    if (!state.hidden.length && !state.del.length) { toast('복구할 숨김·삭제 항목이 없습니다.'); return; }
+    state.hidden = [];
+    state.del = [];
+    state.showHidden = false;
+    state.onlyRetry = false;
+    save(); render(); toast('숨긴 문제를 모두 복구했습니다. (다시 풀기 체크는 유지됨)');
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>
