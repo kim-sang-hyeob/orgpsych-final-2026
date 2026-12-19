@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6~8장 실전 모의고사 (25문항) · 조직심리학 기말</title>
+<style>
+
+:root{color-scheme:light;--paper:#f7f8f4;--white:#fff;--ink:#172623;--muted:#4d5d57;--rule:#d8e0d8;--accent:#18604d;--accent-dark:#104739;--cue:#edf5ef;--scope:#f7edd6;--scope-edge:#8b6426}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--accent-dark);text-underline-offset:3px}a:hover{color:#0b382b}a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #2a806a;outline-offset:3px}
+a,button{-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.3;letter-spacing:-.028em}
+header.hero{max-width:1200px;margin:auto;padding:54px 36px 28px}
+.eyebrow{color:var(--accent);font-size:.88rem;font-weight:740;letter-spacing:.02em}
+.hero h1{font-size:clamp(2.15rem,5vw,3.5rem);font-weight:790;margin:6px 0 9px}
+.subtitle{color:var(--muted);font-size:1.05rem}
+.scope{max-width:1200px;margin:0 auto;padding:0 36px 22px}
+.scope p{background:var(--scope);border-left:3px solid var(--scope-edge);padding:10px 16px;border-radius:0 8px 8px 0;color:#493715}
+.shell{max-width:1200px;margin:auto;display:grid;grid-template-columns:225px minmax(0,1fr);gap:35px;padding:8px 36px 96px}
+nav{align-self:start;position:sticky;top:20px;padding:20px 0 0}
+nav h2{font-size:.94rem;margin:0 0 8px;color:var(--muted)}
+nav ol{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+nav a{display:flex;gap:.65rem;padding:8px 5px;border-bottom:1px solid var(--rule);text-decoration:none;font-size:.91rem;line-height:1.45}
+nav a span{font-feature-settings:"tnum";color:var(--accent);font-weight:740;min-width:1.55rem}
+nav a:hover{background:var(--cue)}
+main{min-width:0}
+article{padding:27px 0 30px;border-top:1px solid var(--rule);scroll-margin-top:13px}
+article:first-child{border-top:0;padding-top:14px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:13px}
+.page{color:var(--accent);font-size:.91rem;font-weight:750;white-space:nowrap}
+article h2,.closing h2{font-size:clamp(1.37rem,3.3vw,1.93rem);font-weight:760}
+.slide{margin:0 0 19px;background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:1800/1013;object-fit:contain}
+.notes > h3,.lecture > h3{font-size:1rem;font-weight:745;margin:0 0 8px}
+.notes p{margin:0 0 10px}
+.notes ul,.notes ol{padding-left:1.55em;margin:7px 0 12px}
+.notes li+li{margin-top:5px}
+.terms{display:grid;grid-template-columns:max-content 1fr;border-block:1px solid var(--rule);margin:9px 0 12px}
+.terms dt,.terms dd{margin:0;padding:7px 11px;border-bottom:1px solid var(--rule)}
+.terms dt{font-weight:700}
+.terms dt span{display:block;font-size:.83rem;color:var(--muted);font-weight:500}
+.terms :nth-last-child(-n+2){border:0}
+table{border-collapse:collapse;width:100%;margin:9px 0 12px;text-align:left;background:#fff}
+th,td{border:1px solid var(--rule);padding:8px 11px;vertical-align:top}
+th{background:var(--cue)}
+.lecture{background:var(--cue);border-left:3px solid #49876e;border-radius:0 8px 8px 0;padding:12px 16px;margin:16px 0 12px}
+.lecture ul{padding:0;list-style:none;margin:0}
+.lecture li+li{margin-top:10px;border-top:1px solid #ceded3;padding-top:8px}
+.lecture p{margin-top:1px}
+.clip{font-size:.86rem;font-weight:720;color:var(--accent-dark)}
+.review{border-top:1px solid var(--rule);padding-top:9px;margin-top:12px}
+.review strong{margin-right:7px}
+.sources{font-size:.89rem;color:var(--muted)}
+.closing{border-top:1px solid var(--rule);padding-top:22px;scroll-margin-top:13px}
+.closing p{margin:9px 0}
+.closing ul{margin:7px 0 16px;padding-left:1.4em}
+.playback[hidden]{display:none}
+.playback{background:#fff;border-top:1px solid var(--rule);box-shadow:0 -8px 24px #1733251a;position:fixed;z-index:3;bottom:0;left:0;right:0;padding:9px 18px}
+.playback-inner{max-width:1130px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.playback strong{flex:1;font-size:.9rem;min-width:150px}
+.playback audio{height:38px;width:min(390px,100%);flex:2}
+button{border:1px solid var(--rule);border-radius:6px;padding:5px 10px;background:#fff;color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer}
+.playback-status{font-size:.85rem;color:var(--muted);flex-basis:100%}
+.playback-status:empty{display:none}
+@media(max-width:800px){.shell{grid-template-columns:minmax(0,1fr);gap:12px;padding-inline:20px}nav{position:static;padding-top:2px}nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}header.hero{padding:36px 20px 17px}.scope{padding:0 20px 13px}}
+@media(max-width:440px){body{font-size:15px}.shell{padding-inline:14px}header.hero,.scope{padding-inline:14px}.section-head{gap:8px}nav ol{grid-template-columns:1fr}.terms{grid-template-columns:1fr}.terms dt{border-bottom:0;padding-bottom:0}.terms dd{padding-top:1px}.terms :nth-last-child(2){border:0}.lecture{padding:10px 12px}.playback audio{flex:1 1 100%;order:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:#fff;font-size:11pt}.shell{display:block;padding:0}.hero,.scope{padding:0 0 14px!important}nav,.playback{display:none!important}article{break-before:page}.slide{max-width:170mm;break-inside:avoid}.lecture,table,dl{break-inside:avoid}}
+
+.chapter-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:.91rem;margin:0 0 12px}
+.chapter-nav a{padding:2px 0}
+nav{max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.gap{font-size:.88rem;color:var(--muted);border-left:2px solid var(--rule);padding:3px 0 3px 11px;margin:10px 0 0}
+.source-row{padding-left:0;list-style:none;margin-top:14px}
+.source-row li{margin:4px 0}
+.index-main{max-width:1200px;margin:auto;padding:8px 36px 70px}
+.index-main h2{font-size:1.25rem;margin:13px 0}
+.index-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.index-list li{border-bottom:1px solid var(--rule)}
+.index-list a{display:grid;grid-template-columns:60px 1fr auto;align-items:center;gap:5px 16px;padding:12px 7px;text-decoration:none}
+.index-list a:hover{background:var(--cue)}
+.index-list .chapter-number{font-weight:750;color:var(--accent)}
+.index-list .chapter-summary{display:block;color:var(--muted);font-size:.92rem}
+.index-list .chapter-size{color:var(--muted);font-size:.87rem;white-space:nowrap}
+@media(max-width:800px){nav{max-height:280px}.index-main{padding-inline:20px}.index-list a{grid-template-columns:44px 1fr}.index-list .chapter-size{grid-column:2}}
+
+.practice,.exam-index{border-top:1px solid var(--rule);padding-top:24px;margin-top:24px;scroll-margin-top:12px}
+.practice h2,.exam-index h2{font-size:clamp(1.38rem,3vw,1.85rem);margin:0 0 10px}
+.practice-intro,.question-no,.quiz-sources,.write-answer{font-size:.9rem;color:var(--muted)}
+.question{padding:21px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.question-no{font-weight:720;color:var(--accent);margin-bottom:5px}
+.question h3{font-size:1.1rem;line-height:1.55;margin-bottom:10px}
+.options{display:grid;gap:5px}
+.options label{display:flex;gap:10px;align-items:baseline;padding:7px 12px;line-height:1.6;border-radius:6px;background:var(--white);border:1px solid var(--rule);cursor:pointer}
+.options label:has(:checked){background:var(--cue);border-color:var(--accent)}
+.options input{accent-color:var(--accent);flex:none;margin:0}
+.write-answer{display:block}
+.write-answer textarea{display:block;width:100%;font:inherit;font-size:1rem;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;color:var(--ink);background:#fff;resize:vertical}
+.solution{margin-top:12px}
+.solution summary{display:list-item;width:fit-content;color:var(--accent-dark);cursor:pointer;font-weight:650;padding:4px 0}
+.solution summary:focus-visible,.write-answer textarea:focus-visible,.options input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.solution-body{background:var(--cue);padding:12px 16px;margin-top:5px;border-radius:7px}
+.solution-body p+p{margin-top:5px}
+.verdict{font-weight:700}.verdict:empty{display:none}
+.quiz-sources a{display:inline-block;padding:2px 0}
+.slide-clue{padding:10px 14px;border-inline-start:3px solid var(--scope-edge);margin-top:12px;background:#fcf6e9}
+.slide-clue h3{font-size:1rem}.slide-clue a{display:inline-block;margin-top:4px}
+.analogy{border-top:1px solid var(--rule);padding-top:8px;font-size:.93rem}
+.expected-index{margin:25px 0}.expected-index h2{margin-bottom:6px}
+.expected-index ul{padding-left:0;list-style:none;margin-top:12px}
+.expected-index li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;border-top:1px solid var(--rule);padding:9px 0}
+.expected-index li strong{min-width:3em}.expected-index a{font-size:.94rem}
+.exam-index p{max-width:85ch}
+.exam-index .exam-stat{color:var(--accent-dark);margin-bottom:8px}
+.exam-patterns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px;margin:22px 0 12px}
+.exam-patterns h3,.practice-index-title{font-size:1.04rem;margin-bottom:6px}
+.practice-index-title{margin-top:22px}
+.quiz-links{display:flex;flex-wrap:wrap;gap:6px 10px;margin:10px 0 18px}
+.quiz-links a{display:inline-block;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:5px 13px}
+@media(max-width:750px){.exam-patterns{grid-template-columns:1fr;gap:12px}}
+@media print{.question{break-inside:avoid}.practice{break-before:page}}
+
+
+.q-toolbar{position:sticky;top:0;z-index:5;background:rgba(247,248,244,.96);backdrop-filter:blur(6px);border:1px solid var(--rule);border-radius:9px;padding:10px 14px;margin:12px 0 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:.88rem}
+.q-toolbar .q-stat{font-weight:700;color:var(--accent-dark);margin-right:auto}
+.q-toolbar button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.q-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.q-actions button{font-size:.82rem;padding:4px 9px;border-radius:6px}
+.q-actions button.is-done{background:var(--cue);border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+.q-actions button.is-del{background:#fdecec;border-color:#c94a4a;color:#9b1c1c;font-weight:700}
+.question.q-hidden{display:none}
+.question.q-dimmed{opacity:.52;background:#f0f2ee;padding-inline:12px;border-radius:8px;margin-block:6px}
+.question.q-marked-del{border-left:4px solid #c94a4a;padding-left:12px;background:#fff8f8}
+.q-toast{font-size:.82rem;color:var(--accent-dark);font-weight:650}
+@media print{.q-toolbar,.q-actions{display:none!important}}
+
+.mock-group-title{font-size:1.25rem;color:var(--accent-dark);margin:28px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+</style>
+</head>
+<body data-page-key="모의고사_6-8장">
+<header class="hero">
+  <div class="chapter-nav" aria-label="단원 이동"><a href="../%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90.html">← 전체 목차</a><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html">6장</a><a href="07%EC%9E%A5.html">7장</a><a href="08%EC%9E%A5.html">8장</a></div>
+  <p class="eyebrow">조직심리학 기말 실전 모의고사</p>
+  <h1>6~8장 실전 모의고사 (25문항)</h1>
+  <p class="subtitle">2026 중간고사 기출 패턴 + 기말 공지(가상 기업 상황 · 4지선다 · WDQ 영문척도 · 단답 · O/X)</p>
+</header>
+<section class="scope" aria-label="사용 안내"><p>다 푼 문제는 <strong>✓ 다 풀음 · 숨기기</strong>로 바로 치울 수 있고(브라우저에 자동 저장), 아예 지우고 싶은 문제는 <strong>🗑 영구 삭제 체크</strong> 후 상단의 <strong>삭제 표시 ID 복사</strong>를 눌러 채팅창에 붙여넣어 주시면 HTML에서 한 번에 영구 삭제해 드립니다.</p></section>
+<main class="index-main">
+<section class="practice" id="mock-exam" aria-labelledby="mock-head" style="border-top:0;padding-top:0;margin-top:0">
+<h2 id="mock-head" style="position:absolute;left:-9999px">6~8장 실전 모의고사</h2>
+<h3 class="mock-group-title" id="part-6">6장 후반 · 작업 동기 I (1~5번)</h3>
+<section class="question" id="m68-1" data-key="1">
+<p class="question-no">1번 · 6장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-1-prompt">한 소비재 기업의 패키징 담당자는 “친환경 소재로 포장재를 바꾸는 이 프로젝트는 내가 평소 중요하게 여기는 환경 보호 가치와 정확히 맞닿아 있어서 큰 보람을 느낀다”고 말했다. Spreitzer(1997)의 심리적 임파워먼트 네 차원 중 이 사례와 가장 직접적으로 관련된 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-1-prompt"><label><input type="radio" name="m68-1" value="1"><span>① 의미(meaning)</span></label><label><input type="radio" name="m68-1" value="2"><span>② 유능감(competence)</span></label><label><input type="radio" name="m68-1" value="3"><span>③ 자결성(self-determination)</span></label><label><input type="radio" name="m68-1" value="4"><span>④ 영향력(impact)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　① 의미(meaning)</p>
+<p>업무 활동이 자신의 가치체계·신념과 부합한다고 느끼는 경험이 의미(meaning)다. 유능감은 해낼 수 있다는 효능감, 자결성은 수행 방식의 자율 선택, 영향력은 조직 결과에 변화를 만든다는 믿음이다.</p>
+<p class="quiz-sources"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#slide-16">6장 PPT 16쪽</a></p></div></details></section>
+<section class="question" id="m68-2" data-key="2">
+<p class="question-no">2번 · 6장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-2-prompt">경력 7년 차의 숙련된 UI 디자이너가 신규 부서에 배치된 뒤, 매일 단순 배너 문구 교체 같은 지나치게 쉬운 작업만 반복하면서 극심한 의욕 저하를 느끼고 있다. Csikszentmihalyi의 몰입(Flow) 모형에서 현재 이 직원이 놓인 상태와 원인으로 가장 적절한 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-2-prompt"><label><input type="radio" name="m68-2" value="1"><span>① 기술 수준에 비해 과제의 도전 수준이 너무 높아 ‘불안(anxiety)’을 겪고 있다.</span></label><label><input type="radio" name="m68-2" value="2"><span>② 기술 수준에 비해 과제의 도전 수준이 너무 낮아 ‘지루함(boredom)’을 겪고 있다.</span></label><label><input type="radio" name="m68-2" value="3"><span>③ 도전과 기술이 균형을 이루어 자기목적적 경험(autotelic experience)에 도달했다.</span></label><label><input type="radio" name="m68-2" value="4"><span>④ 반성적 자의식이 사라져 시간 감각이 왜곡되고 있다.</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　② 기술 수준에 비해 과제의 도전 수준이 너무 낮아 ‘지루함(boredom)’을 겪고 있다.</p>
+<p>기술이 도전보다 크게 높으면 지루함(boredom), 도전이 기술보다 지나치게 높으면 불안(anxiety)이 발생한다.</p>
+<p class="quiz-sources"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#slide-18">6장 PPT 18쪽</a></p></div></details></section>
+<section class="question" id="m68-3" data-key="3">
+<p class="question-no">3번 · 6장 · 연구/개념 · 4지선다</p>
+<h3 id="m68-3-prompt">직장 내 몰입(Flow) 연구에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-3-prompt"><label><input type="radio" name="m68-3" value="1"><span>① 주요 연구방법으로 일상 중 신호를 보내 현재 활동과 상태를 반복 측정하는 경험 표집법(ESM)이 쓰인다.</span></label><label><input type="radio" name="m68-3" value="2"><span>② Csikszentmihalyi & LeFevre(1989) 연구에서는 여가 시간보다 일을 할 때 몰입을 가장 자주 경험하는 것으로 나타났다.</span></label><label><input type="radio" name="m68-3" value="3"><span>③ Demerouti 등(2012)의 4일 추적 연구에 따르면, 직장에서 몰입을 강하게 경험한 직원은 퇴근 후에도 일 생각을 멈추지 못해 심리적 분리가 어렵고 피로가 커졌다.</span></label><label><input type="radio" name="m68-3" value="4"><span>④ 몰입(Flow)은 특정 활동 중의 비교적 일시적인 상태인 반면, 업무열의(Work engagement)는 업무 전반에 대한 비교적 지속적인 긍정 상태다.</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ Demerouti 등(2012)의 4일 추적 연구에 따르면, 직장에서 몰입을 강하게 경험한 직원은 퇴근 후에도 일 생각을 멈추지 못해 심리적 분리가 어렵고 피로가 커졌다.</p>
+<p>Demerouti 등(2012)의 결과는 반대다. 직장에서 몰입을 경험한 사람은 퇴근 후 일로부터 더 잘 분리(detachment↑)되고 활력이 높으며 덜 피곤했다.</p>
+<p class="quiz-sources"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#slide-19">6장 PPT 19쪽</a></p></div></details></section>
+<section class="question" id="m68-4" data-key="">
+<p class="question-no">4번 · 6장 · 가상 기업 사례 · 단답</p>
+<h3 id="m68-4-prompt">한 에이전시의 관리자는 디자인에 열정이 넘치는 신입사원에게 추가 수당 없는 야근을 당연하게 맡기며 “좋아하는 일을 하니 일 자체가 보상일 것”이라고 정당화한다. Kim 등(2020)의 연구에서 이러한 ‘열정 착취 정당화’가 특히 강하게 나타나는 관찰자의 개인차 신념은 무엇인가? (국문 또는 영문)</h3>
+<label class="write-answer">내 답안<textarea aria-labelledby="m68-4-prompt" rows="2"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　공정 세상 신념 (Belief in a Just World)</p>
+<p>Kim 등(2020, Study 8)에서 공정 세상 신념(Belief in a Just World)이 강한 사람일수록 열정 착취를 더 강하게 정당화하는 조절된 매개 효과가 나타났다.</p>
+<p class="quiz-sources"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#slide-20">6장 PPT 20쪽</a></p></div></details></section>
+<section class="question" id="m68-5" data-key="X">
+<p class="question-no">5번 · 6장 · 가상 기업 사례 · O/X</p>
+<h3 id="m68-5-prompt">한 스타트업의 신입사원이 열정적인 팀원들의 분위기에 맞추려 애쓰면서 동료의 열정이 전염되었다. Frank 등(2025)의 연구에 따르면, 이렇게 타인으로부터 전염된 열정은 내면에서 자연스럽게 우러나온 열정보다 더 적은 노력이 수반되며 일방적인 이점만 제공한다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-5-prompt"><label><input type="radio" name="m68-5" value="O"><span>O (맞다)</span></label><label><input type="radio" name="m68-5" value="X"><span>X (틀리다)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　X (틀리다)</p>
+<p>Frank 등(2025)에서 열정 전염은 다른 상태의 전염이나 자발적 열정보다 유독 많은 추가 노력(effort-laden)이 들며, 이점(수행↑·소진↓·유대감↑)과 비용(추가 노력·팀 압박)이 공존한다.</p>
+<p class="quiz-sources"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html#slide-21">6장 PPT 21쪽</a></p></div></details></section>
+
+<h3 class="mock-group-title" id="part-7">7장 · 작업 동기 II (6~15번)</h3>
+<section class="question" id="m68-6" data-key="2">
+<p class="question-no">6번 · 7장 · 계산 · 4지선다</p>
+<h3 id="m68-6-prompt">한 직원이 신규 프로젝트를 맡을지 고민하고 있다. 노력하면 목표 성과를 낼 것이라는 기대(E)는 0.5이다. 성과를 냈을 때 예상되는 두 결과는 ① 특별 보너스(도구성 0.8, 유인가 +10)와 ② 주말 반납 피로(도구성 0.5, 유인가 −4)이다. Vroom의 기대이론 공식에 따라 계산한 동기적 힘(MF)은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-6-prompt"><label><input type="radio" name="m68-6" value="1"><span>① 2.0</span></label><label><input type="radio" name="m68-6" value="2"><span>② 3.0</span></label><label><input type="radio" name="m68-6" value="3"><span>③ 4.0</span></label><label><input type="radio" name="m68-6" value="4"><span>④ 6.0</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　② 3.0</p>
+<p>Σ(I × V) = (0.8 × 10) + (0.5 × −4) = 8 − 2 = 6. 여기에 기대(E = 0.5)를 곱하면 MF = 0.5 × 6 = 3.0이다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-2">7장 PPT 2쪽</a> · <a href="07%EC%9E%A5.html#slide-3">3쪽</a></p></div></details></section>
+<section class="question" id="m68-7" data-key="3">
+<p class="question-no">7번 · 7장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-7-prompt">한 직원은 같은 팀 동료보다 연봉이 적다고 느껴 불형평을 지각했다. 그러나 야근을 줄이거나 이직하는 대신, “저 동료는 나보다 경력이 3년 더 많으니 당연하고, 차라리 같은 입사 동기와 비교하면 내 대우가 나쁘지 않다”고 생각을 바꿨다. Adams의 형평이론에서 이 직원이 사용한 불형평 해소 방식은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-7-prompt"><label><input type="radio" name="m68-7" value="1"><span>① 행동적 방식 — 자신의 투입 감소</span></label><label><input type="radio" name="m68-7" value="2"><span>② 행동적 방식 — 타인의 성과 변경 유도</span></label><label><input type="radio" name="m68-7" value="3"><span>③ 인지적 방식 — 투입 해석 조정 및 비교 대상(referent) 변경</span></label><label><input type="radio" name="m68-7" value="4"><span>④ 비금전적 성과 조작(Greenberg, 1988)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ 인지적 방식 — 투입 해석 조정 및 비교 대상(referent) 변경</p>
+<p>실제 행동(투입·이직)을 바꾸지 않고 머릿속에서 타인의 투입을 재해석하거나 비교 대상(referent)을 바꾸는 것은 인지적 방식이다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-6">7장 PPT 6쪽</a></p></div></details></section>
+<section class="question" id="m68-8" data-key="3">
+<p class="question-no">8번 · 7장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-8-prompt">개당 수당(능률급)을 지급하는 한 공장에서 A직원은 실력이 비슷한 동료보다 개당 단가를 적게 받는다는 사실을 알고 ‘과소지급’ 불형평을 느꼈다. Adams의 형평이론 네 가지 가설 중 이 조건에서 예측되는 A직원의 행동은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-8-prompt"><label><input type="radio" name="m68-8" value="1"><span>① 생산량(양)을 줄이고 품질(질)을 높인다.</span></label><label><input type="radio" name="m68-8" value="2"><span>② 생산량(양)을 늘리고 품질(질)도 높인다.</span></label><label><input type="radio" name="m68-8" value="3"><span>③ 생산량(양)을 늘리고 품질(질)을 낮춘다.</span></label><label><input type="radio" name="m68-8" value="4"><span>④ 생산량(양)을 줄이고 품질(질)도 낮춘다.</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ 생산량(양)을 늘리고 품질(질)을 낮춘다.</p>
+<p>능률급 과소지급 조건에서는 보수 손실을 보충하기 위해 적은 노력으로 낮은 품질의 제품을 더 많이 생산(양↑·질↓)할 것으로 예측된다. (반면 능률급 과다지급은 양↓·질↑)</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-5">7장 PPT 5쪽</a></p></div></details></section>
+<section class="question" id="m68-9" data-key="3">
+<p class="question-no">9번 · 7장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-9-prompt">한 기업의 승진 심사에서 평가 기준과 절차는 사전에 투명하게 공개되었고 탈락 사유도 구체적으로 안내되었다. 그러나 면담 자리에서 본부장이 탈락한 직원에게 “그 실력으로 승진을 기대한 것 자체가 웃기다”며 공개적으로 모욕을 주었다. 조직공정성 네 차원 중 가장 직접적으로 훼손된 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-9-prompt"><label><input type="radio" name="m68-9" value="1"><span>① 분배 공정성(Distributive justice)</span></label><label><input type="radio" name="m68-9" value="2"><span>② 절차 공정성(Procedural justice)</span></label><label><input type="radio" name="m68-9" value="3"><span>③ 대인간 공정성(Interpersonal justice)</span></label><label><input type="radio" name="m68-9" value="4"><span>④ 정보적 공정성(Informational justice)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ 대인간 공정성(Interpersonal justice)</p>
+<p>존중과 존엄을 가지고 대우받았는지의 문제가 대인간 공정성이다. (평가 기준 공개=절차, 탈락 사유 설명=정보적)</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-8">7장 PPT 8쪽</a> · <a href="07%EC%9E%A5.html#slide-11">11쪽</a></p></div></details></section>
+<section class="question" id="m68-10" data-key="3">
+<p class="question-no">10번 · 7장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-10-prompt">한 대기업 인사팀은 연말 고과가 확정된 뒤에도, 평가에 오류나 누락이 있다고 생각하는 직원이 공식 이의를 제기해 재심사를 거쳐 결과를 수정받을 수 있는 제도를 신설했다. Leventhal 등(1980)의 절차공정성 여섯 원칙 중 이 제도와 가장 직접적으로 관련된 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-10-prompt"><label><input type="radio" name="m68-10" value="1"><span>① 일관성(consistency)</span></label><label><input type="radio" name="m68-10" value="2"><span>② 정보의 정확성(accuracy of information)</span></label><label><input type="radio" name="m68-10" value="3"><span>③ 교정가능성(correctability)</span></label><label><input type="radio" name="m68-10" value="4"><span>④ 대표성(representativeness)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ 교정가능성(correctability)</p>
+<p>이미 내려진 결정도 이의제기·재심사로 수정될 기회를 제공하는 원칙이 교정가능성이다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-10">7장 PPT 10쪽</a></p></div></details></section>
+<section class="question" id="m68-11" data-key="4">
+<p class="question-no">11번 · 7장 · 연구 결과 · 4지선다</p>
+<h3 id="m68-11-prompt">조직공정성 및 급여 투명성 연구에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-11-prompt"><label><input type="radio" name="m68-11" value="1"><span>① Greenberg(1988)의 보험회사 실험에서 자기보다 높은 지위의 사무실로 배정된 직원은 수행이 향상되고, 낮은 지위의 사무실로 배정된 직원은 수행이 저하되었다.</span></label><label><input type="radio" name="m68-11" value="2"><span>② 김우영 등(2017)의 연구에서 형평 규범 선호 정도는 미국·중국 종업원보다 일본 종업원이 유의하게 낮았다.</span></label><label><input type="radio" name="m68-11" value="3"><span>③ Henn 등(2025)의 연구에서 급여 결과 투명성보다 급여 결정 기준을 알리는 과정 투명성(process pay transparency)이 임금 만족과 더 강한 관련을 보였다.</span></label><label><input type="radio" name="m68-11" value="4"><span>④ Park, Kim, & Lee(2026)의 연구에서 급여 투명성이 공정성을 거쳐 발언(voice)으로 이어지는 간접효과는 고임금 직원에게서 더 강하게 나타났다.</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④ Park, Kim, & Lee(2026)의 연구에서 급여 투명성이 공정성을 거쳐 발언(voice)으로 이어지는 간접효과는 고임금 직원에게서 더 강하게 나타났다.</p>
+<p>Park, Kim, & Lee(2026)에서 급여 투명성 → 공정성 → 발언(promotive/prohibitive voice) 간접효과는 고임금이 아니라 저임금 직원에게서 더 강하게 나타났다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-6">6쪽</a> · <a href="07%EC%9E%A5.html#slide-9">9쪽</a> · <a href="07%EC%9E%A5.html#slide-13">13쪽</a></p></div></details></section>
+<section class="question" id="m68-12" data-key="2">
+<p class="question-no">12번 · 7장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-12-prompt">한 제조팀 팀장은 매주 불량률 1% 미만을 유지한 작업조에 대해, 직원들이 가장 번거로워하던 ‘주간 상세 공정 일지 작성’ 의무를 면제해 주었다. 그 결과 작업조의 불량률 준수 행동이 크게 증가했다. 강화이론에서 이 팀장이 사용한 기법은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-12-prompt"><label><input type="radio" name="m68-12" value="1"><span>① 정적 강화(Positive reinforcement)</span></label><label><input type="radio" name="m68-12" value="2"><span>② 부적 강화(Negative reinforcement)</span></label><label><input type="radio" name="m68-12" value="3"><span>③ 처벌(Punishment)</span></label><label><input type="radio" name="m68-12" value="4"><span>④ 소거(Extinction)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　② 부적 강화(Negative reinforcement)</p>
+<p>불쾌한 자극(번거로운 일지 작성 의무)을 제거함으로써 바람직한 행동(불량률 준수)의 빈도를 늘렸으므로 부적 강화다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-14">7장 PPT 14쪽</a></p></div></details></section>
+<section class="question" id="m68-13" data-key="1">
+<p class="question-no">13번 · 7장 · 연구/개념 · 4지선다</p>
+<h3 id="m68-13-prompt">강화이론(OB Mod)과 목표설정·기대이론에 대한 설명으로 틀린 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-13-prompt"><label><input type="radio" name="m68-13" value="1"><span>① Peterson & Luthans(2006)의 패스트푸드점 연구에서는 금전적 보상 조건만 수익을 높였고, 피드백과 사회적 인정 같은 비금전적 보상 조건은 유의한 효과가 없었다.</span></label><label><input type="radio" name="m68-13" value="2"><span>② Hollenbeck 등(1989)에 따르면 목표를 사적(private)으로 정할 때보다 공개적(public)으로 설정할 때 목표 몰입이 더 높았다.</span></label><label><input type="radio" name="m68-13" value="3"><span>③ Schkolski(2025)에 따르면 지식근로자(Knowledge Worker)의 복잡한 업무에서는 단순 숫자 목표보다 명확한 방향 제시, 학습 목표, 지속적 피드백, 목표 조정(Goal Adaptation)이 중요하다.</span></label><label><input type="radio" name="m68-13" value="4"><span>④ 기대이론의 실증 검증에서는 피험자간 설계보다 피험자내 설계의 예측 타당도가 더 높게 나타났다.</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　① Peterson & Luthans(2006)의 패스트푸드점 연구에서는 금전적 보상 조건만 수익을 높였고, 피드백과 사회적 인정 같은 비금전적 보상 조건은 유의한 효과가 없었다.</p>
+<p>Peterson & Luthans(2006)에서 비금전적 보상(피드백·사회적 인정) 조건도 수익 36%↑, 드라이브스루 시간 25%↓, 이직 10%↓로 매우 큰 효과를 보였다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-4">4쪽</a> · <a href="07%EC%9E%A5.html#slide-15">15쪽</a> · <a href="07%EC%9E%A5.html#slide-18">18쪽</a></p></div></details></section>
+<section class="question" id="m68-14" data-key="">
+<p class="question-no">14번 · 7장 · 가상 기업 사례 · 단답(영어)</p>
+<h3 id="m68-14-prompt">한 IT 기업의 경영진이 연구개발팀에 지나치게 높은 분기 특허 건수 목표만 강하게 압박하자, 연구원들이 장기 혁신 연구 대신 기존 코드를 억지로 쪼개 편법으로 형식적 특허만 쏟아냈다. Ordóñez 등(2009)은 이처럼 목표를 과잉·잘못 처방할 때 나타나는 체계적 부작용을 무엇이라 명명했는가? (영문 3단어)</h3>
+<label class="write-answer">내 답안<textarea aria-labelledby="m68-14-prompt" rows="2"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　Goals Gone Wild</p>
+<p>Ordóñez 등(2009)은 목표가 강력한 만큼 잘못 설계하거나 과잉 처방하면 편법·비윤리·터널 시야 등 체계적 부작용이 생긴다며 ‘Goals Gone Wild’라고 불렀다.</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-19">7장 PPT 19쪽</a></p></div></details></section>
+<section class="question" id="m68-15" data-key="O">
+<p class="question-no">15번 · 7장 · 연구 결과 · O/X</p>
+<h3 id="m68-15-prompt">Yin 등(2026)의 성장 마인드셋 메타분석(N = 26,594)에 따르면, 성장 마인드셋은 쾌락적 웰빙(hedonic well-being)보다 자기실현적 웰빙(eudaimonic well-being)과, 과업 수행(task performance)보다 조직시민행동(OCB)과 더 강한 정적 관계를 보였다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-15-prompt"><label><input type="radio" name="m68-15" value="O"><span>O (맞다)</span></label><label><input type="radio" name="m68-15" value="X"><span>X (틀리다)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　O (맞다)</p>
+<p>Yin 등(2026) 메타분석 교정 상관: Eudaimonic well-being(.48) > OCB(.35) > Hedonic well-being(.28) > Task performance(.21).</p>
+<p class="quiz-sources"><a href="07%EC%9E%A5.html#slide-22">7장 PPT 22쪽</a></p></div></details></section>
+
+<h3 class="mock-group-title" id="part-8">8장 · 작업 동기 III (16~25번)</h3>
+<section class="question" id="m68-16" data-key="3">
+<p class="question-no">16번 · 8장 · 계산 · 4지선다</p>
+<h3 id="m68-16-prompt">직무 진단 설문지(JDS)로 측정한 어느 직무의 점수가 기술 다양성 6, 과업 정체성 3, 과업 중요성 6, 자율성 4, 피드백 5일 때, Hackman & Oldham의 동기부여 잠재력 점수(MPS)는?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-16-prompt"><label><input type="radio" name="m68-16" value="1"><span>① 60</span></label><label><input type="radio" name="m68-16" value="2"><span>② 80</span></label><label><input type="radio" name="m68-16" value="3"><span>③ 100</span></label><label><input type="radio" name="m68-16" value="4"><span>④ 120</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ 100</p>
+<p>MPS = [(6 + 3 + 6) ÷ 3] × 4 × 5 = 5 × 4 × 5 = 100. (참고: 자율성이나 피드백이 0이면 전체 MPS가 0이 된다.)</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-7">8장 PPT 7쪽</a></p></div></details></section>
+<section class="question" id="m68-17" data-key="1">
+<p class="question-no">17번 · 8장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-17-prompt">한 자동차 부품 공장의 작업자는 그동안 볼트 체결 공정 하나만 반복하다가, 직무 재설계 이후 엔진 모듈 하나를 처음부터 끝까지 스스로 조립해 완성품으로 출고하는 역할을 맡게 되었다. 직무특성모델(JCM)에서 이 변화로 가장 직접적으로 높아진 직무 차원과 매개 심리 상태의 짝은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-17-prompt"><label><input type="radio" name="m68-17" value="1"><span>① 과업 정체성(Task identity) → 일의 의미 경험</span></label><label><input type="radio" name="m68-17" value="2"><span>② 과업 중요성(Task significance) → 결과에 대한 책임감 경험</span></label><label><input type="radio" name="m68-17" value="3"><span>③ 자율성(Autonomy) → 작업 결과에 대한 지식</span></label><label><input type="radio" name="m68-17" value="4"><span>④ 기술 다양성(Skill variety) → 결과에 대한 책임감 경험</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　① 과업 정체성(Task identity) → 일의 의미 경험</p>
+<p>직무를 시작부터 끝까지 완결해 가시적 결과를 보는 정도가 과업 정체성(Task identity)이며, 기술 다양성·과업 중요성과 함께 ‘일의 의미 경험’을 매개한다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-5">8장 PPT 5쪽</a></p></div></details></section>
+<section class="question" id="m68-18" data-key="3">
+<p class="question-no">18번 · 8장 · WDQ 영문 척도 · 4지선다</p>
+<h3 id="m68-18-prompt">다음은 Morgeson & Humphrey(2006)의 Work Design Questionnaire(WDQ) 문항이다. 이 문항이 측정하는 하위 차원은?<br>“The job involves solving problems that have no obvious correct answer.”<br>“The job often involves dealing with problems that I have not met before.”</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-18-prompt"><label><input type="radio" name="m68-18" value="1"><span>① Job Complexity (직무 복잡성)</span></label><label><input type="radio" name="m68-18" value="2"><span>② Information Processing (정보 처리)</span></label><label><input type="radio" name="m68-18" value="3"><span>③ Problem Solving (문제 해결)</span></label><label><input type="radio" name="m68-18" value="4"><span>④ Specialization (전문화)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ Problem Solving (문제 해결)</p>
+<p>명확한 정답이 없는 문제·처음 접하는 비정형적 문제 해결과 창의성을 묻는 문항은 Knowledge Characteristics의 Problem Solving이다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-9">8장 PPT 9쪽 (WDQ)</a></p></div></details></section>
+<section class="question" id="m68-19" data-key="3">
+<p class="question-no">19번 · 8장 · WDQ 영문 척도 · 4지선다</p>
+<h3 id="m68-19-prompt">다음 WDQ 문항이 측정하는 자율성의 하위 유형은?<br>“The job gives me considerable opportunity for independence and freedom in how I do the work.”</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-19-prompt"><label><input type="radio" name="m68-19" value="1"><span>① Work Scheduling Autonomy (작업 일정 자율성)</span></label><label><input type="radio" name="m68-19" value="2"><span>② Decision-Making Autonomy (의사결정 자율성)</span></label><label><input type="radio" name="m68-19" value="3"><span>③ Work Methods Autonomy (작업 방법 자율성)</span></label><label><input type="radio" name="m68-19" value="4"><span>④ Task Variety (과업 다양성)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　③ Work Methods Autonomy (작업 방법 자율성)</p>
+<p>일을 어떤 방식(how)으로 수행할지에 대한 독립성과 자유는 Work Methods Autonomy다. (일정·순서=Scheduling, 판단·의사결정=Decision-Making)</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-9">8장 PPT 9쪽 (WDQ)</a></p></div></details></section>
+<section class="question" id="m68-20" data-key="4">
+<p class="question-no">20번 · 8장 · 성질이 다른 하나 · 4지선다</p>
+<h3 id="m68-20-prompt">다음 중 WDQ(Morgeson & Humphrey, 2006)의 사회적 특성(Social Characteristics) 영역에 속하지 않는 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-20-prompt"><label><input type="radio" name="m68-20" value="1"><span>① Social support</span></label><label><input type="radio" name="m68-20" value="2"><span>② Initiated interdependence</span></label><label><input type="radio" name="m68-20" value="3"><span>③ Feedback from others</span></label><label><input type="radio" name="m68-20" value="4"><span>④ Feedback from job</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　④ Feedback from job</p>
+<p>Feedback from job(직무 자체의 피드백)은 Task Characteristics에 속하고, Feedback from others(상사·동료의 피드백)가 Social Characteristics에 속한다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-9">8장 PPT 9쪽 (WDQ)</a></p></div></details></section>
+<section class="question" id="m68-21" data-key="2">
+<p class="question-no">21번 · 8장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-21-prompt">한 대학병원의 환경미화 직원은 업무 매뉴얼에 없는 새 과업을 추가하지는 않았지만, 자신의 일을 “단순히 바닥을 닦는 일”이 아니라 “환자들이 감염 없이 안전하게 회복하도록 치료 환경을 지키는 의료팀의 일원”으로 스스로 재해석했다. Wrzesniewski & Dutton(2001)의 직무가공 유형 중 여기에 해당하는 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-21-prompt"><label><input type="radio" name="m68-21" value="1"><span>① 과업 가공(Task crafting)</span></label><label><input type="radio" name="m68-21" value="2"><span>② 인지적 가공(Cognitive crafting)</span></label><label><input type="radio" name="m68-21" value="3"><span>③ 관계 가공(Relational crafting)</span></label><label><input type="radio" name="m68-21" value="4"><span>④ 하향식 직무충실화(Top-down job enrichment)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　② 인지적 가공(Cognitive crafting)</p>
+<p>실제 업무 범위나 대인관계는 바꾸지 않고 일의 의미와 정체성에 대한 인식을 재구성한 것이 인지적 가공이다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-11">8장 PPT 11쪽</a> · <a href="08%EC%9E%A5.html#slide-12">12쪽</a></p></div></details></section>
+<section class="question" id="m68-22" data-key="2">
+<p class="question-no">22번 · 8장 · 가상 기업 사례 · 4지선다</p>
+<h3 id="m68-22-prompt">한 주니어 데이터 분석가가 자신의 역량을 높이기 위해 팀장에게 정기적인 1:1 코칭을 요청하고, 동료 선배들에게 분석 보고서에 대한 솔직한 피드백과 조언을 적극적으로 구하기 시작했다. Tims 등(2012)의 JD-R 직무가공 네 요인 중 이 행동에 해당하는 것은?</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-22-prompt"><label><input type="radio" name="m68-22" value="1"><span>① 구조적 직무자원 늘리기(Increasing structural job resources)</span></label><label><input type="radio" name="m68-22" value="2"><span>② 사회적 직무자원 늘리기(Increasing social job resources)</span></label><label><input type="radio" name="m68-22" value="3"><span>③ 도전적 직무요구 늘리기(Increasing challenging job demands)</span></label><label><input type="radio" name="m68-22" value="4"><span>④ 방해적 직무요구 줄이기(Decreasing hindering job demands)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　② 사회적 직무자원 늘리기(Increasing social job resources)</p>
+<p>상사 코칭·피드백·사회적 지지 요청은 사회적 직무자원 늘리기이며, 자율성·다양성·개발 기회 확보는 구조적 직무자원 늘리기다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-15">8장 PPT 15쪽</a></p></div></details></section>
+<section class="question" id="m68-23" data-key="X">
+<p class="question-no">23번 · 8장 · 연구 결과 · O/X</p>
+<h3 id="m68-23-prompt">Rudolph 등(2017)과 Holman 등(2024)의 직무가공 메타분석에 따르면, 방해적 직무요구를 줄이는 직무가공(decreasing hindering demands)은 이직 의도를 유의하게 낮추며 직무 긴장(job strain)을 일관되게 감소시킨다.</h3>
+<div class="options" role="radiogroup" aria-labelledby="m68-23-prompt"><label><input type="radio" name="m68-23" value="O"><span>O (맞다)</span></label><label><input type="radio" name="m68-23" value="X"><span>X (틀리다)</span></label></div>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>정답</strong>　X (틀리다)</p>
+<p>Rudolph 등(2017)에서 방해 요구 줄이기는 이직 의도와 정적(+) 관계(withdrawal/disengagement 가능)를 보였고, Holman 등(2024)에서도 요구 가공(도전·방해 모두)은 오히려 직무 긴장(job strain) 증가와 연결될 수 있었다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-16">8장 PPT 16쪽</a></p></div></details></section>
+<section class="question" id="m68-24" data-key="">
+<p class="question-no">24번 · 8장 · 가상 기업 사례 · 단답</p>
+<h3 id="m68-24-prompt">한 물류센터의 신입 직원들 생산성이 크게 떨어졌다. 센터장이 곧바로 “동기부여가 부족하다”며 성과급을 올리려 하자, 조직심리학 전문가는 동기 문제를 따지기 전에 먼저 점검해야 할 앞의 두 단계가 있다고 조언했다. Mitchell(1997)의 동기 전략 진단 과정에서 1단계와 2단계에 해당하는 요인을 순서대로 쓰시오.</h3>
+<label class="write-answer">내 답안<textarea aria-labelledby="m68-24-prompt" rows="2"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　1단계: 상황적 제약/장애물(장비·자원 부족 등) / 2단계: 능력(ability)과 기술(skill)</p>
+<p>Mitchell(1997)의 4단계 진단 순서는 ① 상황적 제약·장애물 제거 → ② 능력과 기술 점검 → ③ 동기(각성/방향/강도·지속성) 분석 → ④ 조직 맥락에 맞는 동기 전략 선택이다.</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-19">8장 PPT 19쪽</a></p></div></details></section>
+<section class="question" id="m68-25" data-key="">
+<p class="question-no">25번 · 8장 · 가상 기업 사례 · 단답(영어)</p>
+<h3 id="m68-25-prompt">한 영업사원은 절대적인 실적 점수보다 “같은 부서 동료들보다 반드시 더 높은 순위에 올라 타인에게 인정받는 것”을 성취 기준으로 삼으며, 경쟁이 없는 상황에서도 스스로 경쟁 구도를 만든다. Kanfer & Ackerman(2000)의 동기적 특성 설문지(MTQ) 3요인 중 이 직원에게서 높게 나타날 요인을 영어로 쓰시오.</h3>
+<label class="write-answer">내 답안<textarea aria-labelledby="m68-25-prompt" rows="2"></textarea></label>
+<details class="solution"><summary>정답·해설 보기</summary>
+<div class="solution-body"><p class="verdict" aria-live="polite"></p>
+<p class="answer"><strong>모범 답안</strong>　Competitive Excellence</p>
+<p>타인 준거(other-referent) 성취 추구가 Competitive Excellence다. (어제의 나보다 발전하는 자기 준거는 Personal Mastery, 실패 위협 불안은 Achievement Anxiety)</p>
+<p class="quiz-sources"><a href="08%EC%9E%A5.html#slide-19">8장 PPT 19쪽</a></p></div></details></section>
+
+</section>
+<div class="chapter-nav" style="margin-top:28px" aria-label="단원 이동"><a href="../%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90.html">← 전체 목차</a><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html">6장 복습</a><a href="07%EC%9E%A5.html">7장 복습</a><a href="08%EC%9E%A5.html">8장 복습</a></div>
+</main>
+<script>
+document.querySelectorAll('.question[data-key]').forEach(question => {
+  const solution = question.querySelector('.solution');
+  const output = question.querySelector('.verdict');
+  function showResult() {
+    const selected = question.querySelector('input:checked');
+    output.textContent = solution.open && selected
+      ? (selected.value === question.dataset.key ? '내 선택 · 정답' : '내 선택 · 오답') : '';
+  }
+  solution.addEventListener('toggle', showResult);
+  question.addEventListener('change', showResult);
+});
+</script>
+
+<script id="q-manager-script">
+(() => {
+  const questions = Array.from(document.querySelectorAll('.question'));
+  if (!questions.length) return;
+  const storageKey = 'orgpsych_qstate_' + (document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop()));
+  let state = { hidden: [], del: [], showHidden: false };
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (saved) state = { hidden: saved.hidden || [], del: saved.del || [], showHidden: false };
+  } catch (e) {}
+
+  function save() {
+    try { localStorage.setItem(storageKey, JSON.stringify({ hidden: state.hidden, del: state.del })); } catch (e) {}
+  }
+
+  // Insert toolbar at top of first .practice section
+  const firstPractice = document.querySelector('.practice');
+  const toolbar = document.createElement('div');
+  toolbar.className = 'q-toolbar';
+  toolbar.innerHTML = `
+    <span class="q-stat" id="qm-stat"></span>
+    <button type="button" id="qm-toggle-hidden">숨긴 문제 보기</button>
+    <button type="button" id="qm-copy-del">삭제 표시 ID 복사</button>
+    <button type="button" id="qm-copy-hidden">숨긴 문제 ID 복사</button>
+    <button type="button" id="qm-reset">숨김 모두 복구</button>
+    <span class="q-toast" id="qm-toast" role="status"></span>
+  `;
+  if (firstPractice) firstPractice.insertBefore(toolbar, firstPractice.firstChild);
+
+  const statEl = toolbar.querySelector('#qm-stat');
+  const toggleBtn = toolbar.querySelector('#qm-toggle-hidden');
+  const copyDelBtn = toolbar.querySelector('#qm-copy-del');
+  const copyHiddenBtn = toolbar.querySelector('#qm-copy-hidden');
+  const resetBtn = toolbar.querySelector('#qm-reset');
+  const toastEl = toolbar.querySelector('#qm-toast');
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(() => { toastEl.textContent = ''; }, 3000);
+  }
+
+  // Add per-question action buttons
+  questions.forEach((q, idx) => {
+    const qid = q.id || ('q-auto-' + (idx + 1));
+    q.id = qid;
+    const bar = document.createElement('div');
+    bar.className = 'q-actions';
+    bar.innerHTML = `
+      <button type="button" class="btn-hide">✓ 다 풀음 · 숨기기</button>
+      <button type="button" class="btn-del">🗑 영구 삭제 체크</button>
+    `;
+    const btnHide = bar.querySelector('.btn-hide');
+    const btnDel = bar.querySelector('.btn-del');
+    btnHide.addEventListener('click', () => {
+      const i = state.hidden.indexOf(qid);
+      if (i === -1) state.hidden.push(qid); else state.hidden.splice(i, 1);
+      save(); render();
+    });
+    btnDel.addEventListener('click', () => {
+      const i = state.del.indexOf(qid);
+      if (i === -1) {
+        state.del.push(qid);
+        if (!state.hidden.includes(qid)) state.hidden.push(qid);
+      } else {
+        state.del.splice(i, 1);
+      }
+      save(); render();
+    });
+    q.appendChild(bar);
+  });
+
+  function render() {
+    let visibleCount = 0;
+    questions.forEach(q => {
+      const qid = q.id;
+      const isHidden = state.hidden.includes(qid);
+      const isDel = state.del.includes(qid);
+      q.classList.toggle('q-hidden', isHidden && !state.showHidden);
+      q.classList.toggle('q-dimmed', isHidden && state.showHidden);
+      q.classList.toggle('q-marked-del', isDel);
+      if (!isHidden) visibleCount++;
+      const btnHide = q.querySelector('.btn-hide');
+      const btnDel = q.querySelector('.btn-del');
+      btnHide.classList.toggle('is-done', isHidden);
+      btnHide.textContent = isHidden ? '↩ 숨김 해제' : '✓ 다 풀음 · 숨기기';
+      btnDel.classList.toggle('is-del', isDel);
+      btnDel.textContent = isDel ? '🗑 삭제 체크됨 (취소)' : '🗑 영구 삭제 체크';
+    });
+    statEl.textContent = `남은 문제 ${visibleCount} / ${questions.length} · 숨김 ${state.hidden.length} · 삭제체크 ${state.del.length}`;
+    toggleBtn.classList.toggle('active', state.showHidden);
+    toggleBtn.textContent = state.showHidden ? '남은 문제만 보기' : `숨긴 문제 보기 (${state.hidden.length})`;
+  }
+
+  function copyList(ids, label) {
+    if (!ids.length) { toast(`${label}가 없습니다.`); return; }
+    const page = document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop());
+    const text = `[${page} 삭제 요청] ` + ids.join(', ');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast(`복사됨! 채팅에 붙여넣으세요 (${ids.length}개)`))
+        .catch(() => prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text));
+    } else {
+      prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text);
+    }
+  }
+
+  toggleBtn.addEventListener('click', () => { state.showHidden = !state.showHidden; render(); });
+  copyDelBtn.addEventListener('click', () => copyList(state.del, '삭제 체크한 문제'));
+  copyHiddenBtn.addEventListener('click', () => copyList(state.hidden, '숨긴 문제'));
+  resetBtn.addEventListener('click', () => {
+    if (!state.hidden.length && !state.del.length) { toast('복구할 항목이 없습니다.'); return; }
+    state.hidden = [];
+    state.del = [];
+    state.showHidden = false;
+    save(); render(); toast('모든 문제를 다시 표시합니다.');
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>

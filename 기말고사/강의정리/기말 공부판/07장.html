@@ -121,9 +121,23 @@ nav{max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;overscroll-
 .quiz-links a{display:inline-block;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:5px 13px}
 @media(max-width:750px){.exam-patterns{grid-template-columns:1fr;gap:12px}}
 @media print{.question{break-inside:avoid}.practice{break-before:page}}
+
+
+.q-toolbar{position:sticky;top:0;z-index:5;background:rgba(247,248,244,.96);backdrop-filter:blur(6px);border:1px solid var(--rule);border-radius:9px;padding:10px 14px;margin:12px 0 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:.88rem}
+.q-toolbar .q-stat{font-weight:700;color:var(--accent-dark);margin-right:auto}
+.q-toolbar button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.q-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.q-actions button{font-size:.82rem;padding:4px 9px;border-radius:6px}
+.q-actions button.is-done{background:var(--cue);border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+.q-actions button.is-del{background:#fdecec;border-color:#c94a4a;color:#9b1c1c;font-weight:700}
+.question.q-hidden{display:none}
+.question.q-dimmed{opacity:.52;background:#f0f2ee;padding-inline:12px;border-radius:8px;margin-block:6px}
+.question.q-marked-del{border-left:4px solid #c94a4a;padding-left:12px;background:#fff8f8}
+.q-toast{font-size:.82rem;color:var(--accent-dark);font-weight:650}
+@media print{.q-toolbar,.q-actions{display:none!important}}
 </style>
 </head>
-<body>
+<body data-page-key="7장">
 <header class="hero">
 <div class="chapter-nav" aria-label="단원 이동"><a href="../%EA%B8%B0%EB%A7%90%20%EC%B2%AB%20%EB%8B%A8%EC%9B%90%20-%206%EC%9E%A5%2015-21%EC%AA%BD.html">← 6장 후반</a><a href="../%EA%B8%B0%EB%A7%90%20%EA%B3%B5%EB%B6%80%ED%8C%90.html">전체 목차</a><a href="08%EC%9E%A5.html">8장 →</a></div><p class="sources"><a href="#expected">PPT 예상문제 3개</a> · <a href="#practice">이 장 연습문제 10개 풀기 ↓</a></p>
 <p class="eyebrow">조직심리학 · 기말 대비 · 7장</p>
@@ -476,5 +490,127 @@ document.getElementById('clip-close').addEventListener('click', () => {
   player.pause();
   playerBar.hidden = true;
 });
-</script></body>
+</script>
+<script id="q-manager-script">
+(() => {
+  const questions = Array.from(document.querySelectorAll('.question'));
+  if (!questions.length) return;
+  const storageKey = 'orgpsych_qstate_' + (document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop()));
+  let state = { hidden: [], del: [], showHidden: false };
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (saved) state = { hidden: saved.hidden || [], del: saved.del || [], showHidden: false };
+  } catch (e) {}
+
+  function save() {
+    try { localStorage.setItem(storageKey, JSON.stringify({ hidden: state.hidden, del: state.del })); } catch (e) {}
+  }
+
+  // Insert toolbar at top of first .practice section
+  const firstPractice = document.querySelector('.practice');
+  const toolbar = document.createElement('div');
+  toolbar.className = 'q-toolbar';
+  toolbar.innerHTML = `
+    <span class="q-stat" id="qm-stat"></span>
+    <button type="button" id="qm-toggle-hidden">숨긴 문제 보기</button>
+    <button type="button" id="qm-copy-del">삭제 표시 ID 복사</button>
+    <button type="button" id="qm-copy-hidden">숨긴 문제 ID 복사</button>
+    <button type="button" id="qm-reset">숨김 모두 복구</button>
+    <span class="q-toast" id="qm-toast" role="status"></span>
+  `;
+  if (firstPractice) firstPractice.insertBefore(toolbar, firstPractice.firstChild);
+
+  const statEl = toolbar.querySelector('#qm-stat');
+  const toggleBtn = toolbar.querySelector('#qm-toggle-hidden');
+  const copyDelBtn = toolbar.querySelector('#qm-copy-del');
+  const copyHiddenBtn = toolbar.querySelector('#qm-copy-hidden');
+  const resetBtn = toolbar.querySelector('#qm-reset');
+  const toastEl = toolbar.querySelector('#qm-toast');
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(() => { toastEl.textContent = ''; }, 3000);
+  }
+
+  // Add per-question action buttons
+  questions.forEach((q, idx) => {
+    const qid = q.id || ('q-auto-' + (idx + 1));
+    q.id = qid;
+    const bar = document.createElement('div');
+    bar.className = 'q-actions';
+    bar.innerHTML = `
+      <button type="button" class="btn-hide">✓ 다 풀음 · 숨기기</button>
+      <button type="button" class="btn-del">🗑 영구 삭제 체크</button>
+    `;
+    const btnHide = bar.querySelector('.btn-hide');
+    const btnDel = bar.querySelector('.btn-del');
+    btnHide.addEventListener('click', () => {
+      const i = state.hidden.indexOf(qid);
+      if (i === -1) state.hidden.push(qid); else state.hidden.splice(i, 1);
+      save(); render();
+    });
+    btnDel.addEventListener('click', () => {
+      const i = state.del.indexOf(qid);
+      if (i === -1) {
+        state.del.push(qid);
+        if (!state.hidden.includes(qid)) state.hidden.push(qid);
+      } else {
+        state.del.splice(i, 1);
+      }
+      save(); render();
+    });
+    q.appendChild(bar);
+  });
+
+  function render() {
+    let visibleCount = 0;
+    questions.forEach(q => {
+      const qid = q.id;
+      const isHidden = state.hidden.includes(qid);
+      const isDel = state.del.includes(qid);
+      q.classList.toggle('q-hidden', isHidden && !state.showHidden);
+      q.classList.toggle('q-dimmed', isHidden && state.showHidden);
+      q.classList.toggle('q-marked-del', isDel);
+      if (!isHidden) visibleCount++;
+      const btnHide = q.querySelector('.btn-hide');
+      const btnDel = q.querySelector('.btn-del');
+      btnHide.classList.toggle('is-done', isHidden);
+      btnHide.textContent = isHidden ? '↩ 숨김 해제' : '✓ 다 풀음 · 숨기기';
+      btnDel.classList.toggle('is-del', isDel);
+      btnDel.textContent = isDel ? '🗑 삭제 체크됨 (취소)' : '🗑 영구 삭제 체크';
+    });
+    statEl.textContent = `남은 문제 ${visibleCount} / ${questions.length} · 숨김 ${state.hidden.length} · 삭제체크 ${state.del.length}`;
+    toggleBtn.classList.toggle('active', state.showHidden);
+    toggleBtn.textContent = state.showHidden ? '남은 문제만 보기' : `숨긴 문제 보기 (${state.hidden.length})`;
+  }
+
+  function copyList(ids, label) {
+    if (!ids.length) { toast(`${label}가 없습니다.`); return; }
+    const page = document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop());
+    const text = `[${page} 삭제 요청] ` + ids.join(', ');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast(`복사됨! 채팅에 붙여넣으세요 (${ids.length}개)`))
+        .catch(() => prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text));
+    } else {
+      prompt('아래 텍스트를 복사해 채팅에 붙여넣어 주세요:', text);
+    }
+  }
+
+  toggleBtn.addEventListener('click', () => { state.showHidden = !state.showHidden; render(); });
+  copyDelBtn.addEventListener('click', () => copyList(state.del, '삭제 체크한 문제'));
+  copyHiddenBtn.addEventListener('click', () => copyList(state.hidden, '숨긴 문제'));
+  resetBtn.addEventListener('click', () => {
+    if (!state.hidden.length && !state.del.length) { toast('복구할 항목이 없습니다.'); return; }
+    state.hidden = [];
+    state.del = [];
+    state.showHidden = false;
+    save(); render(); toast('모든 문제를 다시 표시합니다.');
+  });
+
+  render();
+})();
+</script>
+
+</body>
 </html>
