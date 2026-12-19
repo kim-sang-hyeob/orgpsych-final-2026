@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="ko">
-<head>
-<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>10장 리더십 II · 조직심리학 기말</title>
 <style>
 :root{color-scheme:light;--paper:#f7f8f4;--white:#fff;--ink:#172623;--muted:#4d5d57;--rule:#d8e0d8;--accent:#18604d;--accent-dark:#104739;--cue:#edf5ef;--scope:#f7edd6;--scope-edge:#8b6426}
@@ -133,6 +132,9 @@ nav{max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;overscroll-
 .question.q-hidden{display:none}
 .question.q-dimmed{opacity:.52;background:#f0f2ee;padding-inline:12px;border-radius:8px;margin-block:6px}
 .question.q-marked-del{border-left:4px solid #c94a4a;padding-left:12px;background:#fff8f8}
+.q-actions button.is-retry{background:#fef3c7;border-color:#d97706;color:#92400e;font-weight:700}
+.q-toolbar button.retry-active{background:#d97706;color:#fff;border-color:#b45309}
+.question.q-marked-retry{border-left:4px solid #d97706;padding-left:12px;background:#fffbeb;border-radius:0 8px 8px 0}
 .q-toast{font-size:.82rem;color:var(--accent-dark);font-weight:650}
 @media print{.q-toolbar,.q-actions{display:none!important}}
 </style>
@@ -496,14 +498,33 @@ document.getElementById('clip-close').addEventListener('click', () => {
   const questions = Array.from(document.querySelectorAll('.question'));
   if (!questions.length) return;
   const storageKey = 'orgpsych_qstate_' + (document.body.dataset.pageKey || decodeURIComponent(location.pathname.split('/').pop()));
-  let state = { hidden: [], del: [], showHidden: false };
+  let state = { hidden: [], del: [], retry: [], showHidden: false, onlyRetry: false };
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
-    if (saved) state = { hidden: saved.hidden || [], del: saved.del || [], showHidden: false };
+    if (saved) {
+      state = {
+        hidden: saved.hidden || [],
+        del: saved.del || [],
+        retry: saved.retry || [],
+        showHidden: false,
+        onlyRetry: false
+      };
+    }
   } catch (e) {}
 
   function save() {
-    try { localStorage.setItem(storageKey, JSON.stringify({ hidden: state.hidden, del: state.del })); } catch (e) {}
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({
+        hidden: state.hidden,
+        del: state.del,
+        retry: state.retry
+      }));
+    } catch (e) {}
+  }
+
+  function removeFrom(arr, id) {
+    const i = arr.indexOf(id);
+    if (i !== -1) arr.splice(i, 1);
   }
 
   // Insert toolbar at top of first .practice section
@@ -512,18 +533,20 @@ document.getElementById('clip-close').addEventListener('click', () => {
   toolbar.className = 'q-toolbar';
   toolbar.innerHTML = `
     <span class="q-stat" id="qm-stat"></span>
+    <button type="button" id="qm-only-retry">🔁 다시 풀 문제만 보기 (0)</button>
+    <button type="button" id="qm-clear-answers">🔄 답안 초기화</button>
     <button type="button" id="qm-toggle-hidden">숨긴 문제 보기</button>
-    <button type="button" id="qm-copy-del">삭제 표시 ID 복사</button>
-    <button type="button" id="qm-copy-hidden">숨긴 문제 ID 복사</button>
-    <button type="button" id="qm-reset">숨김 모두 복구</button>
+    <button type="button" id="qm-copy-del">삭제 ID 복사</button>
+    <button type="button" id="qm-reset">숨김 복구</button>
     <span class="q-toast" id="qm-toast" role="status"></span>
   `;
   if (firstPractice) firstPractice.insertBefore(toolbar, firstPractice.firstChild);
 
   const statEl = toolbar.querySelector('#qm-stat');
+  const onlyRetryBtn = toolbar.querySelector('#qm-only-retry');
+  const clearAnsBtn = toolbar.querySelector('#qm-clear-answers');
   const toggleBtn = toolbar.querySelector('#qm-toggle-hidden');
   const copyDelBtn = toolbar.querySelector('#qm-copy-del');
-  const copyHiddenBtn = toolbar.querySelector('#qm-copy-hidden');
   const resetBtn = toolbar.querySelector('#qm-reset');
   const toastEl = toolbar.querySelector('#qm-toast');
 
@@ -540,49 +563,102 @@ document.getElementById('clip-close').addEventListener('click', () => {
     const bar = document.createElement('div');
     bar.className = 'q-actions';
     bar.innerHTML = `
+      <button type="button" class="btn-retry">🔁 다시 풀기 체크</button>
       <button type="button" class="btn-hide">✓ 다 풀음 · 숨기기</button>
       <button type="button" class="btn-del">🗑 영구 삭제 체크</button>
     `;
+    const btnRetry = bar.querySelector('.btn-retry');
     const btnHide = bar.querySelector('.btn-hide');
     const btnDel = bar.querySelector('.btn-del');
-    btnHide.addEventListener('click', () => {
-      const i = state.hidden.indexOf(qid);
-      if (i === -1) state.hidden.push(qid); else state.hidden.splice(i, 1);
+
+    btnRetry.addEventListener('click', () => {
+      const i = state.retry.indexOf(qid);
+      if (i === -1) {
+        state.retry.push(qid);
+        removeFrom(state.hidden, qid);
+        removeFrom(state.del, qid);
+      } else {
+        state.retry.splice(i, 1);
+      }
       save(); render();
     });
+
+    btnHide.addEventListener('click', () => {
+      const i = state.hidden.indexOf(qid);
+      if (i === -1) {
+        state.hidden.push(qid);
+        if (state.retry.includes(qid)) {
+          removeFrom(state.retry, qid);
+          toast('완료 숨김 처리 (다시 풀기 해제)');
+        }
+      } else {
+        state.hidden.splice(i, 1);
+      }
+      save(); render();
+    });
+
     btnDel.addEventListener('click', () => {
       const i = state.del.indexOf(qid);
       if (i === -1) {
         state.del.push(qid);
         if (!state.hidden.includes(qid)) state.hidden.push(qid);
+        removeFrom(state.retry, qid);
       } else {
         state.del.splice(i, 1);
       }
       save(); render();
     });
+
     q.appendChild(bar);
   });
 
   function render() {
-    let visibleCount = 0;
+    let remainingCount = 0;
+    let shownCount = 0;
     questions.forEach(q => {
       const qid = q.id;
       const isHidden = state.hidden.includes(qid);
       const isDel = state.del.includes(qid);
-      q.classList.toggle('q-hidden', isHidden && !state.showHidden);
-      q.classList.toggle('q-dimmed', isHidden && state.showHidden);
+      const isRetry = state.retry.includes(qid);
+      if (!isHidden) remainingCount++;
+
+      let shouldHide = false;
+      if (state.onlyRetry) {
+        shouldHide = !isRetry;
+      } else {
+        shouldHide = isHidden && !state.showHidden;
+      }
+      if (!shouldHide) shownCount++;
+
+      q.classList.toggle('q-hidden', shouldHide);
+      q.classList.toggle('q-dimmed', !state.onlyRetry && isHidden && state.showHidden);
       q.classList.toggle('q-marked-del', isDel);
-      if (!isHidden) visibleCount++;
+      q.classList.toggle('q-marked-retry', isRetry);
+
+      const btnRetry = q.querySelector('.btn-retry');
       const btnHide = q.querySelector('.btn-hide');
       const btnDel = q.querySelector('.btn-del');
+      btnRetry.classList.toggle('is-retry', isRetry);
+      btnRetry.textContent = isRetry ? '🔁 다시 풀기 체크됨 (취소)' : '🔁 다시 풀기 체크';
       btnHide.classList.toggle('is-done', isHidden);
       btnHide.textContent = isHidden ? '↩ 숨김 해제' : '✓ 다 풀음 · 숨기기';
       btnDel.classList.toggle('is-del', isDel);
       btnDel.textContent = isDel ? '🗑 삭제 체크됨 (취소)' : '🗑 영구 삭제 체크';
     });
-    statEl.textContent = `남은 문제 ${visibleCount} / ${questions.length} · 숨김 ${state.hidden.length} · 삭제체크 ${state.del.length}`;
-    toggleBtn.classList.toggle('active', state.showHidden);
-    toggleBtn.textContent = state.showHidden ? '남은 문제만 보기' : `숨긴 문제 보기 (${state.hidden.length})`;
+
+    statEl.textContent = state.onlyRetry
+      ? `다시 풀 문제 ${shownCount}개 표시 중 · 전체 남은 ${remainingCount} / ${questions.length}`
+      : `남은 ${remainingCount} / ${questions.length} · 다시풀기 ${state.retry.length} · 숨김 ${state.hidden.length} · 삭제 ${state.del.length}`;
+
+    onlyRetryBtn.classList.toggle('retry-active', state.onlyRetry);
+    onlyRetryBtn.textContent = state.onlyRetry
+      ? `전체 문제 보기 (다시풀기 ${state.retry.length})`
+      : `🔁 다시 풀 문제만 보기 (${state.retry.length})`;
+
+    toggleBtn.classList.toggle('active', !state.onlyRetry && state.showHidden);
+    toggleBtn.textContent = (!state.onlyRetry && state.showHidden)
+      ? '남은 문제만 보기'
+      : `숨긴 문제 보기 (${state.hidden.length})`;
   }
 
   function copyList(ids, label) {
@@ -597,15 +673,41 @@ document.getElementById('clip-close').addEventListener('click', () => {
     }
   }
 
-  toggleBtn.addEventListener('click', () => { state.showHidden = !state.showHidden; render(); });
+  onlyRetryBtn.addEventListener('click', () => {
+    if (!state.onlyRetry && !state.retry.length) {
+      toast('다시 풀기로 체크한 문제가 아직 없습니다.');
+      return;
+    }
+    state.onlyRetry = !state.onlyRetry;
+    render();
+  });
+
+  clearAnsBtn.addEventListener('click', () => {
+    let cleared = 0;
+    questions.forEach(q => {
+      if (q.classList.contains('q-hidden')) return;
+      q.querySelectorAll('input[type="radio"]:checked, input[type="checkbox"]:checked').forEach(el => { el.checked = false; });
+      q.querySelectorAll('textarea').forEach(el => { el.value = ''; });
+      q.querySelectorAll('.verdict').forEach(el => { el.textContent = ''; });
+      q.querySelectorAll('details.solution').forEach(d => { d.open = false; });
+      cleared++;
+    });
+    toast(`표시된 ${cleared}문항의 선택·해설을 초기화했습니다.`);
+  });
+
+  toggleBtn.addEventListener('click', () => {
+    state.onlyRetry = false;
+    state.showHidden = !state.showHidden;
+    render();
+  });
   copyDelBtn.addEventListener('click', () => copyList(state.del, '삭제 체크한 문제'));
-  copyHiddenBtn.addEventListener('click', () => copyList(state.hidden, '숨긴 문제'));
   resetBtn.addEventListener('click', () => {
-    if (!state.hidden.length && !state.del.length) { toast('복구할 항목이 없습니다.'); return; }
+    if (!state.hidden.length && !state.del.length) { toast('복구할 숨김·삭제 항목이 없습니다.'); return; }
     state.hidden = [];
     state.del = [];
     state.showHidden = false;
-    save(); render(); toast('모든 문제를 다시 표시합니다.');
+    state.onlyRetry = false;
+    save(); render(); toast('숨긴 문제를 모두 복구했습니다. (다시 풀기 체크는 유지됨)');
   });
 
   render();
